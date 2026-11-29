@@ -1,9 +1,9 @@
 {
   "code": "EBMT",
   "ticker": "EBMT",
-  "last_updated": "2026-11-28 07:30:34",
+  "last_updated": "2026-11-29 07:30:33",
   "period": "5y",
-  "data_points": 7,
+  "data_points": 8,
   "data": [
     {
       "date": "2022-05-12",
@@ -60,6 +60,14 @@
       "low": 19.13,
       "close": 19.67,
       "volume": 23615
+    },
+    {
+      "date": "2026-11-27",
+      "open": 19.8,
+      "high": 19.94,
+      "low": 19.25,
+      "close": 19.94,
+      "volume": 12305
     }
   ]
 }
