@@ -1,9 +1,9 @@
 {
   "code": "CTW",
   "ticker": "CTW",
-  "last_updated": "2026-11-30 07:25:20",
+  "last_updated": "2026-12-01 07:25:16",
   "period": "5y",
-  "data_points": 331,
+  "data_points": 332,
   "data": [
     {
       "date": "2025-08-06",
@@ -2652,6 +2652,14 @@
       "low": 1.08,
       "close": 1.08,
       "volume": 0
+    },
+    {
+      "date": "2026-11-30",
+      "open": 1.15,
+      "high": 1.2,
+      "low": 0.95,
+      "close": 0.95,
+      "volume": 6400
     }
   ]
 }

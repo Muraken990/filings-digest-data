@@ -1,25 +1,17 @@
 {
   "code": "CCS",
   "ticker": "CCS",
-  "last_updated": "2026-11-30 07:18:23",
+  "last_updated": "2026-12-01 07:18:20",
   "period": "5y",
   "data_points": 1255,
   "data": [
     {
-      "date": "2021-11-29",
-      "open": 66.61,
-      "high": 67.25,
-      "low": 63.9,
-      "close": 66.49,
-      "volume": 436100
-    },
-    {
       "date": "2021-11-30",
-      "open": 65.96,
-      "high": 67.47,
-      "low": 64.5,
-      "close": 65.59,
-      "volume": 556600
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-01",
@@ -2207,7 +2199,7 @@
     },
     {
       "date": "2023-01-03",
-      "open": 47.85,
+      "open": 47.84,
       "high": 48.4,
       "low": 46.9,
       "close": 47.99,
@@ -10044,6 +10036,14 @@
       "low": 52.12,
       "close": 53.63,
       "volume": 114500
+    },
+    {
+      "date": "2026-11-30",
+      "open": 53.03,
+      "high": 53.35,
+      "low": 52.28,
+      "close": 52.28,
+      "volume": 341300
     }
   ]
 }

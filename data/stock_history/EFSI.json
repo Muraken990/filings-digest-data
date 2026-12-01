@@ -1,26 +1,10 @@
 {
   "code": "EFSI",
   "ticker": "EFSI",
-  "last_updated": "2026-11-30 07:31:22",
+  "last_updated": "2026-12-01 07:31:30",
   "period": "5y",
-  "data_points": 1255,
+  "data_points": 1254,
   "data": [
-    {
-      "date": "2021-11-29",
-      "open": 29.41,
-      "high": 29.41,
-      "low": 29.41,
-      "close": 29.41,
-      "volume": 0
-    },
-    {
-      "date": "2021-11-30",
-      "open": 29.92,
-      "high": 29.92,
-      "low": 29.92,
-      "close": 29.92,
-      "volume": 300
-    },
     {
       "date": "2021-12-01",
       "open": 29.84,
@@ -10044,6 +10028,14 @@
       "low": 44.5,
       "close": 44.86,
       "volume": 19300
+    },
+    {
+      "date": "2026-11-30",
+      "open": 44.92,
+      "high": 45.03,
+      "low": 44.65,
+      "close": 44.78,
+      "volume": 20900
     }
   ]
 }

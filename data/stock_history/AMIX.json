@@ -1,9 +1,9 @@
 {
   "code": "AMIX",
   "ticker": "AMIX",
-  "last_updated": "2026-11-30 07:05:18",
+  "last_updated": "2026-12-01 07:05:15",
   "period": "5y",
-  "data_points": 712,
+  "data_points": 713,
   "data": [
     {
       "date": "2024-01-29",
@@ -5700,6 +5700,14 @@
       "low": 0.91,
       "close": 0.93,
       "volume": 75700
+    },
+    {
+      "date": "2026-11-30",
+      "open": 0.97,
+      "high": 1.11,
+      "low": 0.94,
+      "close": 1.06,
+      "volume": 204800
     }
   ]
 }

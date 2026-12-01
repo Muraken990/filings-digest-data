@@ -1,9 +1,9 @@
 {
   "code": "APC",
   "ticker": "APC",
-  "last_updated": "2026-11-30 07:06:12",
+  "last_updated": "2026-12-01 07:06:09",
   "period": "5y",
-  "data_points": 200,
+  "data_points": 201,
   "data": [
     {
       "date": "2026-02-12",
@@ -1604,6 +1604,14 @@
       "low": 14.08,
       "close": 14.5,
       "volume": 86300
+    },
+    {
+      "date": "2026-11-30",
+      "open": 14.42,
+      "high": 14.74,
+      "low": 14.29,
+      "close": 14.57,
+      "volume": 201600
     }
   ]
 }
