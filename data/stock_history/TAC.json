@@ -1,25 +1,17 @@
 {
   "code": "TAC",
   "ticker": "TAC",
-  "last_updated": "2026-11-30 12:16:33",
+  "last_updated": "2026-12-01 12:27:00",
   "period": "5y",
   "data_points": 1255,
   "data": [
     {
-      "date": "2021-11-29",
-      "open": 9.58,
-      "high": 9.59,
-      "low": 9.43,
-      "close": 9.5,
-      "volume": 205600
-    },
-    {
       "date": "2021-11-30",
-      "open": 9.55,
-      "high": 9.55,
-      "low": 9.15,
-      "close": 9.39,
-      "volume": 253900
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-01",
@@ -4399,7 +4391,7 @@
     },
     {
       "date": "2024-02-06",
-      "open": 6.53,
+      "open": 6.54,
       "high": 6.67,
       "low": 6.52,
       "close": 6.64,
@@ -10044,6 +10036,14 @@
       "low": 12.85,
       "close": 13.04,
       "volume": 549600
+    },
+    {
+      "date": "2026-11-30",
+      "open": 13.02,
+      "high": 13.33,
+      "low": 13.0,
+      "close": 13.27,
+      "volume": 894100
     }
   ]
 }

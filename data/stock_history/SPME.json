@@ -1,9 +1,9 @@
 {
   "code": "SPME",
   "ticker": "SPME",
-  "last_updated": "2026-11-30 12:13:10",
+  "last_updated": "2026-12-01 12:23:38",
   "period": "5y",
-  "data_points": 347,
+  "data_points": 348,
   "data": [
     {
       "date": "2025-07-15",
@@ -615,7 +615,7 @@
     },
     {
       "date": "2025-10-30",
-      "open": 23.09,
+      "open": 23.1,
       "high": 23.21,
       "low": 23.05,
       "close": 23.1,
@@ -2780,6 +2780,14 @@
       "low": 24.36,
       "close": 24.37,
       "volume": 200
+    },
+    {
+      "date": "2026-11-30",
+      "open": 24.38,
+      "high": 24.47,
+      "low": 24.15,
+      "close": 24.15,
+      "volume": 15800
     }
   ]
 }

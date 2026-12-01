@@ -1,26 +1,10 @@
 {
   "code": "TRAW",
   "ticker": "TRAW",
-  "last_updated": "2026-11-30 12:20:01",
+  "last_updated": "2026-12-01 12:30:28",
   "period": "5y",
-  "data_points": 1255,
+  "data_points": 1254,
   "data": [
-    {
-      "date": "2021-11-29",
-      "open": 80.0,
-      "high": 80.75,
-      "low": 76.25,
-      "close": 76.25,
-      "volume": 9040
-    },
-    {
-      "date": "2021-11-30",
-      "open": 76.25,
-      "high": 78.75,
-      "low": 72.25,
-      "close": 75.0,
-      "volume": 16232
-    },
     {
       "date": "2021-12-01",
       "open": 74.5,
@@ -10044,6 +10028,14 @@
       "low": 0.26,
       "close": 0.35,
       "volume": 546500
+    },
+    {
+      "date": "2026-11-30",
+      "open": 0.35,
+      "high": 0.42,
+      "low": 0.33,
+      "close": 0.36,
+      "volume": 873600
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "SGP",
   "ticker": "SGP",
-  "last_updated": "2026-11-30 12:10:28",
+  "last_updated": "2026-12-01 12:20:56",
   "period": "5y",
-  "data_points": 204,
+  "data_points": 205,
   "data": [
     {
       "date": "2026-02-06",
@@ -1636,6 +1636,14 @@
       "low": 33.0,
       "close": 33.59,
       "volume": 57300
+    },
+    {
+      "date": "2026-11-30",
+      "open": 33.8,
+      "high": 35.41,
+      "low": 31.86,
+      "close": 32.01,
+      "volume": 113000
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "TCPA",
   "ticker": "TCPA",
-  "last_updated": "2026-11-30 12:16:38",
+  "last_updated": "2026-12-01 12:27:06",
   "period": "5y",
-  "data_points": 282,
+  "data_points": 283,
   "data": [
     {
       "date": "2025-10-15",
@@ -2260,6 +2260,14 @@
       "low": 20.21,
       "close": 20.3,
       "volume": 28000
+    },
+    {
+      "date": "2026-11-30",
+      "open": 20.3,
+      "high": 20.63,
+      "low": 20.01,
+      "close": 20.63,
+      "volume": 257500
     }
   ]
 }
