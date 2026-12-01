@@ -1,25 +1,17 @@
 {
   "code": "HIG",
   "ticker": "HIG",
-  "last_updated": "2026-11-30 09:37:04",
+  "last_updated": "2026-12-01 11:35:18",
   "period": "5y",
   "data_points": 1255,
   "data": [
     {
-      "date": "2021-11-29",
-      "open": 63.39,
-      "high": 63.57,
-      "low": 62.06,
-      "close": 62.11,
-      "volume": 1664300
-    },
-    {
       "date": "2021-11-30",
-      "open": 61.68,
-      "high": 61.83,
-      "low": 59.86,
-      "close": 60.17,
-      "volume": 3631800
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-01",
@@ -4968,7 +4960,7 @@
     {
       "date": "2024-05-17",
       "open": 98.47,
-      "high": 99.21,
+      "high": 99.22,
       "low": 98.16,
       "close": 98.83,
       "volume": 3411800
@@ -10044,6 +10036,14 @@
       "low": 139.36,
       "close": 139.58,
       "volume": 585700
+    },
+    {
+      "date": "2026-11-30",
+      "open": 139.31,
+      "high": 139.8,
+      "low": 136.84,
+      "close": 137.17,
+      "volume": 2827400
     }
   ]
 }

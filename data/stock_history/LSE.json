@@ -1,9 +1,9 @@
 {
   "code": "LSE",
   "ticker": "LSE",
-  "last_updated": "2026-11-30 09:50:09",
+  "last_updated": "2026-12-01 11:48:22",
   "period": "5y",
-  "data_points": 486,
+  "data_points": 487,
   "data": [
     {
       "date": "2024-12-19",
@@ -3892,6 +3892,14 @@
       "low": 5.14,
       "close": 5.35,
       "volume": 2100
+    },
+    {
+      "date": "2026-11-30",
+      "open": 5.15,
+      "high": 5.21,
+      "low": 5.15,
+      "close": 5.21,
+      "volume": 900
     }
   ]
 }
