@@ -1,9 +1,9 @@
 {
   "code": "CAI",
   "ticker": "CAI",
-  "last_updated": "2026-12-01 07:17:23",
+  "last_updated": "2026-12-02 07:17:27",
   "period": "5y",
-  "data_points": 365,
+  "data_points": 366,
   "data": [
     {
       "date": "2025-06-18",
@@ -2924,6 +2924,14 @@
       "low": 17.8,
       "close": 18.18,
       "volume": 4099000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 18.59,
+      "high": 19.68,
+      "low": 17.88,
+      "close": 17.97,
+      "volume": 5200500
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "AMCI",
   "ticker": "AMCI",
-  "last_updated": "2026-12-01 07:05:14",
+  "last_updated": "2026-12-02 07:05:16",
   "period": "5y",
-  "data_points": 966,
+  "data_points": 967,
   "data": [
     {
       "date": "2023-01-25",
@@ -7732,6 +7732,14 @@
       "low": 0.9,
       "close": 1.0,
       "volume": 313900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.05,
+      "high": 1.27,
+      "low": 0.98,
+      "close": 1.15,
+      "volume": 207600
     }
   ]
 }

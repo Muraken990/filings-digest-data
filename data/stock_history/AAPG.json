@@ -1,9 +1,9 @@
 {
   "code": "AAPG",
   "ticker": "AAPG",
-  "last_updated": "2026-12-01 07:00:04",
+  "last_updated": "2026-12-02 07:00:05",
   "period": "5y",
-  "data_points": 465,
+  "data_points": 466,
   "data": [
     {
       "date": "2025-01-24",
@@ -3724,6 +3724,14 @@
       "low": 15.39,
       "close": 15.97,
       "volume": 43100
+    },
+    {
+      "date": "2026-12-01",
+      "open": 15.95,
+      "high": 16.4,
+      "low": 15.49,
+      "close": 15.73,
+      "volume": 12900
     }
   ]
 }

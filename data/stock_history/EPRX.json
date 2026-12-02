@@ -1,9 +1,9 @@
 {
   "code": "EPRX",
   "ticker": "EPRX",
-  "last_updated": "2026-12-01 07:33:19",
+  "last_updated": "2026-12-02 07:33:17",
   "period": "5y",
-  "data_points": 666,
+  "data_points": 667,
   "data": [
     {
       "date": "2024-04-05",
@@ -5332,6 +5332,14 @@
       "low": 6.28,
       "close": 6.74,
       "volume": 1327800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 6.78,
+      "high": 6.82,
+      "low": 6.27,
+      "close": 6.29,
+      "volume": 599800
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "EMBC",
   "ticker": "EMBC",
-  "last_updated": "2026-12-01 07:32:24",
+  "last_updated": "2026-12-02 07:32:24",
   "period": "5y",
-  "data_points": 1178,
+  "data_points": 1179,
   "data": [
     {
       "date": "2022-03-22",
@@ -743,7 +743,7 @@
     },
     {
       "date": "2022-08-03",
-      "open": 26.2,
+      "open": 26.19,
       "high": 27.01,
       "low": 25.64,
       "close": 25.84,
@@ -9428,6 +9428,14 @@
       "low": 7.41,
       "close": 7.95,
       "volume": 1923900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 7.92,
+      "high": 8.2,
+      "low": 7.72,
+      "close": 8.1,
+      "volume": 1069000
     }
   ]
 }

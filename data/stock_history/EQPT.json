@@ -1,9 +1,9 @@
 {
   "code": "EQPT",
   "ticker": "EQPT",
-  "last_updated": "2026-12-01 07:33:20",
+  "last_updated": "2026-12-02 07:33:19",
   "period": "5y",
-  "data_points": 215,
+  "data_points": 216,
   "data": [
     {
       "date": "2026-01-23",
@@ -1724,6 +1724,14 @@
       "low": 15.66,
       "close": 16.74,
       "volume": 2597100
+    },
+    {
+      "date": "2026-12-01",
+      "open": 16.81,
+      "high": 17.97,
+      "low": 16.81,
+      "close": 17.72,
+      "volume": 2728500
     }
   ]
 }

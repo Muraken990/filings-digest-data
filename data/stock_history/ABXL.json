@@ -1,9 +1,9 @@
 {
   "code": "ABXL",
   "ticker": "ABXL",
-  "last_updated": "2026-12-01 07:00:08",
+  "last_updated": "2026-12-02 07:00:09",
   "period": "5y",
-  "data_points": 756,
+  "data_points": 757,
   "data": [
     {
       "date": "2023-11-24",
@@ -6052,6 +6052,14 @@
       "low": 22.61,
       "close": 24.39,
       "volume": 30000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 24.25,
+      "high": 24.25,
+      "low": 23.23,
+      "close": 23.75,
+      "volume": 24000
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "CART",
   "ticker": "CART",
-  "last_updated": "2026-12-01 07:17:26",
+  "last_updated": "2026-12-02 07:17:30",
   "period": "5y",
-  "data_points": 803,
+  "data_points": 804,
   "data": [
     {
       "date": "2023-09-19",
@@ -6428,6 +6428,14 @@
       "low": 56.84,
       "close": 57.02,
       "volume": 4159500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 57.06,
+      "high": 57.29,
+      "low": 56.87,
+      "close": 57.17,
+      "volume": 2042900
     }
   ]
 }

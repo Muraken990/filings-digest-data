@@ -1,9 +1,9 @@
 {
   "code": "CMDB",
   "ticker": "CMDB",
-  "last_updated": "2026-12-01 07:21:46",
+  "last_updated": "2026-12-02 07:21:52",
   "period": "5y",
-  "data_points": 398,
+  "data_points": 399,
   "data": [
     {
       "date": "2025-05-01",
@@ -3188,6 +3188,14 @@
       "low": 17.57,
       "close": 17.65,
       "volume": 31800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 17.93,
+      "high": 18.11,
+      "low": 17.63,
+      "close": 17.74,
+      "volume": 28900
     }
   ]
 }

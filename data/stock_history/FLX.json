@@ -1,9 +1,9 @@
 {
   "code": "FLX",
   "ticker": "FLX",
-  "last_updated": "2026-12-01 07:37:43",
+  "last_updated": "2026-12-02 07:37:37",
   "period": "5y",
-  "data_points": 540,
+  "data_points": 541,
   "data": [
     {
       "date": "2024-10-04",
@@ -4324,6 +4324,14 @@
       "low": 1.19,
       "close": 1.24,
       "volume": 62000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.28,
+      "high": 1.51,
+      "low": 1.24,
+      "close": 1.49,
+      "volume": 103900
     }
   ]
 }

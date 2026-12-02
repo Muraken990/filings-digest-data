@@ -1,9 +1,9 @@
 {
   "code": "BKHA",
   "ticker": "BKHA",
-  "last_updated": "2026-12-01 07:13:07",
+  "last_updated": "2026-12-02 07:13:11",
   "period": "5y",
-  "data_points": 95,
+  "data_points": 96,
   "data": [
     {
       "date": "2026-07-17",
@@ -763,7 +763,15 @@
       "high": 1.24,
       "low": 0.96,
       "close": 1.03,
-      "volume": 50495600
+      "volume": 50694200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.0,
+      "high": 1.11,
+      "low": 0.97,
+      "close": 0.99,
+      "volume": 2110700
     }
   ]
 }

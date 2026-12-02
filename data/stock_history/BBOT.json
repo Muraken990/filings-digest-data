@@ -1,9 +1,9 @@
 {
   "code": "BBOT",
   "ticker": "BBOT",
-  "last_updated": "2026-12-01 07:11:17",
+  "last_updated": "2026-12-02 07:11:21",
   "period": "5y",
-  "data_points": 704,
+  "data_points": 705,
   "data": [
     {
       "date": "2024-02-09",
@@ -5635,7 +5635,15 @@
       "high": 2.45,
       "low": 2.25,
       "close": 2.35,
-      "volume": 620200
+      "volume": 630400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 2.31,
+      "high": 2.36,
+      "low": 1.62,
+      "close": 1.65,
+      "volume": 3787000
     }
   ]
 }

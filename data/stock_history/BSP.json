@@ -1,9 +1,9 @@
 {
   "code": "BSP",
   "ticker": "BSP",
-  "last_updated": "2026-12-01 07:15:40",
+  "last_updated": "2026-12-02 07:15:44",
   "period": "5y",
-  "data_points": 106,
+  "data_points": 107,
   "data": [
     {
       "date": "2026-07-01",
@@ -852,6 +852,14 @@
       "low": 42.9,
       "close": 43.11,
       "volume": 5553100
+    },
+    {
+      "date": "2026-12-01",
+      "open": 43.08,
+      "high": 45.5,
+      "low": 41.37,
+      "close": 45.21,
+      "volume": 4520100
     }
   ]
 }

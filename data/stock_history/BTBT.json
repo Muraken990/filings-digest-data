@@ -1,18 +1,10 @@
 {
   "code": "BTBT",
   "ticker": "BTBT",
-  "last_updated": "2026-12-01 07:15:41",
+  "last_updated": "2026-12-02 07:15:46",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 10.0,
-      "high": 10.04,
-      "low": 9.3,
-      "close": 9.42,
-      "volume": 2342600
-    },
     {
       "date": "2021-12-02",
       "open": 9.3,
@@ -10035,7 +10027,15 @@
       "high": 0.57,
       "low": 0.47,
       "close": 0.54,
-      "volume": 39005400
+      "volume": 39047600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.57,
+      "high": 0.67,
+      "low": 0.57,
+      "close": 0.62,
+      "volume": 36569900
     }
   ]
 }

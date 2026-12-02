@@ -1,18 +1,10 @@
 {
   "code": "BMBL",
   "ticker": "BMBL",
-  "last_updated": "2026-12-01 07:13:57",
+  "last_updated": "2026-12-02 07:14:01",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 34.7,
-      "high": 35.95,
-      "low": 32.0,
-      "close": 32.08,
-      "volume": 1928400
-    },
     {
       "date": "2021-12-02",
       "open": 32.33,
@@ -10035,7 +10027,15 @@
       "high": 6.03,
       "low": 5.99,
       "close": 6.0,
-      "volume": 3335400
+      "volume": 3383800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 6.01,
+      "high": 6.02,
+      "low": 6.0,
+      "close": 6.01,
+      "volume": 1229100
     }
   ]
 }

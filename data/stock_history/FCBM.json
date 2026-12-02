@@ -1,9 +1,9 @@
 {
   "code": "FCBM",
   "ticker": "FCBM",
-  "last_updated": "2026-12-01 07:35:59",
+  "last_updated": "2026-12-02 07:35:53",
   "period": "5y",
-  "data_points": 114,
+  "data_points": 115,
   "data": [
     {
       "date": "2026-06-18",
@@ -916,6 +916,14 @@
       "low": 13.07,
       "close": 13.27,
       "volume": 106500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 13.27,
+      "high": 13.39,
+      "low": 13.15,
+      "close": 13.26,
+      "volume": 73600
     }
   ]
 }

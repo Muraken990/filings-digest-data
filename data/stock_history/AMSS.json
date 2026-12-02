@@ -1,9 +1,9 @@
 {
   "code": "AMSS",
   "ticker": "AMSS",
-  "last_updated": "2026-12-01 07:05:18",
+  "last_updated": "2026-12-02 07:05:20",
   "period": "5y",
-  "data_points": 134,
+  "data_points": 135,
   "data": [
     {
       "date": "2026-05-20",
@@ -1076,6 +1076,14 @@
       "low": 0.18,
       "close": 0.18,
       "volume": 110400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.18,
+      "high": 0.25,
+      "low": 0.18,
+      "close": 0.22,
+      "volume": 847600
     }
   ]
 }

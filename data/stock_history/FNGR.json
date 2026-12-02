@@ -1,9 +1,9 @@
 {
   "code": "FNGR",
   "ticker": "FNGR",
-  "last_updated": "2026-12-01 07:37:47",
+  "last_updated": "2026-12-02 07:37:40",
   "period": "5y",
-  "data_points": 4,
+  "data_points": 5,
   "data": [
     {
       "date": "2026-11-24",
@@ -35,7 +35,15 @@
       "high": 0.02,
       "low": 0.01,
       "close": 0.02,
-      "volume": 289759924
+      "volume": 299605491
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.02,
+      "high": 0.02,
+      "low": 0.01,
+      "close": 0.01,
+      "volume": 62352030
     }
   ]
 }

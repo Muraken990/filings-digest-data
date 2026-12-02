@@ -1,9 +1,9 @@
 {
   "code": "BMM",
   "ticker": "BMM",
-  "last_updated": "2026-12-01 07:13:58",
+  "last_updated": "2026-12-02 07:14:02",
   "period": "5y",
-  "data_points": 214,
+  "data_points": 215,
   "data": [
     {
       "date": "2026-01-26",
@@ -1716,6 +1716,14 @@
       "low": 2.58,
       "close": 2.67,
       "volume": 987800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 2.69,
+      "high": 2.85,
+      "low": 2.69,
+      "close": 2.79,
+      "volume": 240200
     }
   ]
 }

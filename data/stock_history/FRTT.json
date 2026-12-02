@@ -1,9 +1,9 @@
 {
   "code": "FRTT",
   "ticker": "FRTT",
-  "last_updated": "2026-12-01 07:38:38",
+  "last_updated": "2026-12-02 07:38:32",
   "period": "5y",
-  "data_points": 122,
+  "data_points": 123,
   "data": [
     {
       "date": "2026-06-08",
@@ -980,6 +980,14 @@
       "low": 0.44,
       "close": 0.45,
       "volume": 67400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.44,
+      "high": 0.44,
+      "low": 0.35,
+      "close": 0.36,
+      "volume": 263400
     }
   ]
 }

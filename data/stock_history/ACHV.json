@@ -1,9 +1,9 @@
 {
   "code": "ACHV",
   "ticker": "ACHV",
-  "last_updated": "2026-12-01 07:00:55",
+  "last_updated": "2026-12-02 07:00:56",
   "period": "5y",
-  "data_points": 9,
+  "data_points": 10,
   "data": [
     {
       "date": "2026-11-02",
@@ -76,6 +76,14 @@
       "low": 5.79,
       "close": 6.12,
       "volume": 1106606
+    },
+    {
+      "date": "2026-12-01",
+      "open": 6.18,
+      "high": 6.4,
+      "low": 6.07,
+      "close": 6.37,
+      "volume": 587714
     }
   ]
 }

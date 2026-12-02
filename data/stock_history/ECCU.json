@@ -1,9 +1,9 @@
 {
   "code": "ECCU",
   "ticker": "ECCU",
-  "last_updated": "2026-12-01 07:30:38",
+  "last_updated": "2026-12-02 07:30:41",
   "period": "5y",
-  "data_points": 487,
+  "data_points": 488,
   "data": [
     {
       "date": "2024-12-19",
@@ -3900,6 +3900,14 @@
       "low": 25.14,
       "close": 25.14,
       "volume": 600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 25.14,
+      "high": 25.14,
+      "low": 25.06,
+      "close": 25.1,
+      "volume": 3000
     }
   ]
 }

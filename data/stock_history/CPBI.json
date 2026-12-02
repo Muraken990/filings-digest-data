@@ -1,9 +1,9 @@
 {
   "code": "CPBI",
   "ticker": "CPBI",
-  "last_updated": "2026-12-01 07:23:31",
+  "last_updated": "2026-12-02 07:23:37",
   "period": "5y",
-  "data_points": 780,
+  "data_points": 781,
   "data": [
     {
       "date": "2023-10-20",
@@ -6244,6 +6244,14 @@
       "low": 20.11,
       "close": 20.23,
       "volume": 4200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 20.11,
+      "high": 20.2,
+      "low": 20.0,
+      "close": 20.0,
+      "volume": 5500
     }
   ]
 }

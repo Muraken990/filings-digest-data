@@ -1,9 +1,9 @@
 {
   "code": "ENRD",
   "ticker": "ENRD",
-  "last_updated": "2026-12-01 07:32:29",
+  "last_updated": "2026-12-02 07:32:28",
   "period": "5y",
-  "data_points": 120,
+  "data_points": 121,
   "data": [
     {
       "date": "2026-06-10",
@@ -964,6 +964,14 @@
       "low": 1.84,
       "close": 1.92,
       "volume": 85500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 2.0,
+      "high": 2.11,
+      "low": 1.94,
+      "close": 1.99,
+      "volume": 66100
     }
   ]
 }

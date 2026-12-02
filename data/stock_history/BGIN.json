@@ -1,9 +1,9 @@
 {
   "code": "BGIN",
   "ticker": "BGIN",
-  "last_updated": "2026-12-01 07:12:13",
+  "last_updated": "2026-12-02 07:12:17",
   "period": "5y",
-  "data_points": 279,
+  "data_points": 280,
   "data": [
     {
       "date": "2025-10-21",
@@ -2236,6 +2236,14 @@
       "low": 5.49,
       "close": 5.72,
       "volume": 178600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 5.77,
+      "high": 6.0,
+      "low": 5.6,
+      "close": 6.0,
+      "volume": 226600
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "ASPC",
   "ticker": "ASPC",
-  "last_updated": "2026-12-01 07:07:53",
+  "last_updated": "2026-12-02 07:07:56",
   "period": "5y",
-  "data_points": 478,
+  "data_points": 479,
   "data": [
     {
       "date": "2025-01-03",
@@ -3828,6 +3828,14 @@
       "low": 10.11,
       "close": 10.12,
       "volume": 700
+    },
+    {
+      "date": "2026-12-01",
+      "open": 10.12,
+      "high": 10.12,
+      "low": 10.12,
+      "close": 10.12,
+      "volume": 0
     }
   ]
 }

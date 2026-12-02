@@ -1,9 +1,9 @@
 {
   "code": "FBGL",
   "ticker": "FBGL",
-  "last_updated": "2026-12-01 07:35:10",
+  "last_updated": "2026-12-02 07:35:05",
   "period": "5y",
-  "data_points": 456,
+  "data_points": 457,
   "data": [
     {
       "date": "2025-02-06",
@@ -3652,6 +3652,14 @@
       "low": 1.6,
       "close": 1.63,
       "volume": 4400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.7,
+      "high": 1.7,
+      "low": 1.44,
+      "close": 1.47,
+      "volume": 10900
     }
   ]
 }

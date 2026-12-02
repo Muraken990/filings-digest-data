@@ -1,9 +1,9 @@
 {
   "code": "COPR",
   "ticker": "COPR",
-  "last_updated": "2026-12-01 07:23:29",
+  "last_updated": "2026-12-02 07:23:35",
   "period": "5y",
-  "data_points": 105,
+  "data_points": 106,
   "data": [
     {
       "date": "2026-07-02",
@@ -844,6 +844,14 @@
       "low": 0.83,
       "close": 0.85,
       "volume": 44200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.88,
+      "high": 1.0,
+      "low": 0.85,
+      "close": 0.85,
+      "volume": 10800
     }
   ]
 }

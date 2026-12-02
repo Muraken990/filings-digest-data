@@ -1,9 +1,9 @@
 {
   "code": "CICC",
   "ticker": "CICC",
-  "last_updated": "2026-12-01 07:20:51",
+  "last_updated": "2026-12-02 07:20:57",
   "period": "5y",
-  "data_points": 201,
+  "data_points": 202,
   "data": [
     {
       "date": "2026-02-12",
@@ -1612,6 +1612,14 @@
       "low": 23.75,
       "close": 23.76,
       "volume": 44700
+    },
+    {
+      "date": "2026-12-01",
+      "open": 23.81,
+      "high": 23.97,
+      "low": 23.81,
+      "close": 23.89,
+      "volume": 2300
     }
   ]
 }

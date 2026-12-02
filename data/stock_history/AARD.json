@@ -1,9 +1,9 @@
 {
   "code": "AARD",
   "ticker": "AARD",
-  "last_updated": "2026-12-01 07:00:04",
+  "last_updated": "2026-12-02 07:00:05",
   "period": "5y",
-  "data_points": 451,
+  "data_points": 452,
   "data": [
     {
       "date": "2025-02-13",
@@ -3612,6 +3612,14 @@
       "low": 1.05,
       "close": 1.15,
       "volume": 243100
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.13,
+      "high": 1.25,
+      "low": 1.09,
+      "close": 1.19,
+      "volume": 248900
     }
   ]
 }

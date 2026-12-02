@@ -1,9 +1,9 @@
 {
   "code": "ADAMG",
   "ticker": "ADAMG",
-  "last_updated": "2026-12-01 07:00:59",
+  "last_updated": "2026-12-02 07:01:00",
   "period": "5y",
-  "data_points": 471,
+  "data_points": 472,
   "data": [
     {
       "date": "2025-01-15",
@@ -3772,6 +3772,14 @@
       "low": 23.43,
       "close": 23.55,
       "volume": 10500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 23.55,
+      "high": 23.61,
+      "low": 23.5,
+      "close": 23.51,
+      "volume": 11800
     }
   ]
 }

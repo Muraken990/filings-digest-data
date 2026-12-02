@@ -1,9 +1,9 @@
 {
   "code": "ALPS",
   "ticker": "ALPS",
-  "last_updated": "2026-12-01 07:04:25",
+  "last_updated": "2026-12-02 07:04:27",
   "period": "5y",
-  "data_points": 271,
+  "data_points": 272,
   "data": [
     {
       "date": "2025-10-31",
@@ -2172,6 +2172,14 @@
       "low": 0.56,
       "close": 0.59,
       "volume": 11300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.59,
+      "high": 0.6,
+      "low": 0.51,
+      "close": 0.51,
+      "volume": 31300
     }
   ]
 }

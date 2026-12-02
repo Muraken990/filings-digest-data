@@ -1,9 +1,9 @@
 {
   "code": "AZUL",
   "ticker": "AZUL",
-  "last_updated": "2026-12-01 07:10:26",
+  "last_updated": "2026-12-02 07:10:29",
   "period": "5y",
-  "data_points": 129,
+  "data_points": 130,
   "data": [
     {
       "date": "2026-05-28",
@@ -1036,6 +1036,14 @@
       "low": 4.05,
       "close": 4.23,
       "volume": 121700
+    },
+    {
+      "date": "2026-12-01",
+      "open": 4.21,
+      "high": 4.21,
+      "low": 3.97,
+      "close": 4.04,
+      "volume": 175500
     }
   ]
 }

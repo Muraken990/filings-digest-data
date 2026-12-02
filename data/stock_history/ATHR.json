@@ -1,9 +1,9 @@
 {
   "code": "ATHR",
   "ticker": "ATHR",
-  "last_updated": "2026-12-01 07:08:42",
+  "last_updated": "2026-12-02 07:08:45",
   "period": "5y",
-  "data_points": 412,
+  "data_points": 413,
   "data": [
     {
       "date": "2025-04-10",
@@ -3300,6 +3300,14 @@
       "low": 1.25,
       "close": 1.43,
       "volume": 50000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.42,
+      "high": 1.49,
+      "low": 1.2,
+      "close": 1.47,
+      "volume": 22300
     }
   ]
 }

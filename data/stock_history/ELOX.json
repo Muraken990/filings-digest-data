@@ -1,9 +1,9 @@
 {
   "code": "ELOX",
   "ticker": "ELOX",
-  "last_updated": "2026-12-01 07:31:37",
+  "last_updated": "2026-12-02 07:31:37",
   "period": "5y",
-  "data_points": 121,
+  "data_points": 122,
   "data": [
     {
       "date": "2026-06-09",
@@ -972,6 +972,14 @@
       "low": 12.21,
       "close": 13.62,
       "volume": 12500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 13.73,
+      "high": 14.0,
+      "low": 12.18,
+      "close": 12.86,
+      "volume": 14600
     }
   ]
 }

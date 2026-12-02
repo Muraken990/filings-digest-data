@@ -1,9 +1,9 @@
 {
   "code": "CBC",
   "ticker": "CBC",
-  "last_updated": "2026-12-01 07:18:13",
+  "last_updated": "2026-12-02 07:18:18",
   "period": "5y",
-  "data_points": 256,
+  "data_points": 257,
   "data": [
     {
       "date": "2025-11-21",
@@ -2052,6 +2052,14 @@
       "low": 36.3,
       "close": 36.34,
       "volume": 881600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 36.35,
+      "high": 36.62,
+      "low": 35.94,
+      "close": 36.32,
+      "volume": 969500
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "DETX",
   "ticker": "DETX",
-  "last_updated": "2026-12-01 07:27:07",
+  "last_updated": "2026-12-02 07:27:09",
   "period": "5y",
-  "data_points": 155,
+  "data_points": 156,
   "data": [
     {
       "date": "2026-04-21",
@@ -1244,6 +1244,14 @@
       "low": 0.83,
       "close": 0.89,
       "volume": 25400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.87,
+      "high": 0.9,
+      "low": 0.72,
+      "close": 0.73,
+      "volume": 41200
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "code": "BANFP",
   "ticker": "BANFP",
-  "last_updated": "2026-12-01 07:10:28",
+  "last_updated": "2026-12-02 07:10:32",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 20.69,
-      "high": 20.69,
-      "low": 20.69,
-      "close": 20.69,
-      "volume": 0
-    },
     {
       "date": "2021-12-02",
       "open": 20.06,
@@ -10036,6 +10028,14 @@
       "low": 25.48,
       "close": 25.65,
       "volume": 400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 26.0,
+      "high": 26.0,
+      "low": 25.6,
+      "close": 25.8,
+      "volume": 1600
     }
   ]
 }

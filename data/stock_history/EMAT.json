@@ -1,9 +1,9 @@
 {
   "code": "EMAT",
   "ticker": "EMAT",
-  "last_updated": "2026-12-01 07:32:24",
+  "last_updated": "2026-12-02 07:32:24",
   "period": "5y",
-  "data_points": 226,
+  "data_points": 227,
   "data": [
     {
       "date": "2026-01-07",
@@ -1812,6 +1812,14 @@
       "low": 0.73,
       "close": 0.81,
       "volume": 501600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.9,
+      "high": 1.24,
+      "low": 0.85,
+      "close": 1.17,
+      "volume": 2148300
     }
   ]
 }

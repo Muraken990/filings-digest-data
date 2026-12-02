@@ -1,9 +1,9 @@
 {
   "code": "DHCNL",
   "ticker": "DHCNL",
-  "last_updated": "2026-12-01 07:27:56",
+  "last_updated": "2026-12-02 07:27:58",
   "period": "5y",
-  "data_points": 45,
+  "data_points": 46,
   "data": [
     {
       "date": "2026-04-16",
@@ -364,6 +364,14 @@
       "low": 17.53,
       "close": 18.03,
       "volume": 100258
+    },
+    {
+      "date": "2026-12-01",
+      "open": 18.09,
+      "high": 18.64,
+      "low": 17.92,
+      "close": 18.28,
+      "volume": 6369
     }
   ]
 }

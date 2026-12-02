@@ -1,18 +1,10 @@
 {
   "code": "AIMD",
   "ticker": "AIMD",
-  "last_updated": "2026-12-01 07:03:31",
+  "last_updated": "2026-12-02 07:03:32",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 255.0,
-      "high": 258.75,
-      "low": 153.75,
-      "close": 168.75,
-      "volume": 19
-    },
     {
       "date": "2021-12-02",
       "open": 255.0,
@@ -10036,6 +10028,14 @@
       "low": 0.81,
       "close": 0.97,
       "volume": 116300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.96,
+      "high": 0.98,
+      "low": 0.86,
+      "close": 0.89,
+      "volume": 50200
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "code": "AMTD",
   "ticker": "AMTD",
-  "last_updated": "2026-12-01 07:05:19",
+  "last_updated": "2026-12-02 07:05:20",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 20.04,
-      "high": 20.04,
-      "low": 18.96,
-      "close": 19.38,
-      "volume": 1017
-    },
     {
       "date": "2021-12-02",
       "open": 19.14,
@@ -10036,6 +10028,14 @@
       "low": 10.56,
       "close": 10.75,
       "volume": 5100
+    },
+    {
+      "date": "2026-12-01",
+      "open": 10.16,
+      "high": 10.79,
+      "low": 9.99,
+      "close": 10.74,
+      "volume": 3500
     }
   ]
 }

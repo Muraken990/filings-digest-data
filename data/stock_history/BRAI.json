@@ -1,9 +1,9 @@
 {
   "code": "BRAI",
   "ticker": "BRAI",
-  "last_updated": "2026-12-01 07:14:51",
+  "last_updated": "2026-12-02 07:14:55",
   "period": "5y",
-  "data_points": 201,
+  "data_points": 202,
   "data": [
     {
       "date": "2026-02-12",
@@ -1611,7 +1611,15 @@
       "high": 2.4,
       "low": 1.32,
       "close": 1.34,
-      "volume": 11184800
+      "volume": 11420800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.56,
+      "high": 1.56,
+      "low": 1.4,
+      "close": 1.47,
+      "volume": 3383700
     }
   ]
 }

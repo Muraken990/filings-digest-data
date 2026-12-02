@@ -1,18 +1,10 @@
 {
   "code": "ACIC",
   "ticker": "ACIC",
-  "last_updated": "2026-12-01 07:00:56",
+  "last_updated": "2026-12-02 07:00:56",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 3.82,
-      "high": 3.97,
-      "low": 3.68,
-      "close": 3.77,
-      "volume": 191600
-    },
     {
       "date": "2021-12-02",
       "open": 3.76,
@@ -10035,7 +10027,15 @@
       "high": 10.45,
       "low": 10.1,
       "close": 10.13,
-      "volume": 196300
+      "volume": 206400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 10.38,
+      "high": 10.46,
+      "low": 10.1,
+      "close": 10.21,
+      "volume": 430900
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "BRBI",
   "ticker": "BRBI",
-  "last_updated": "2026-12-01 07:14:51",
+  "last_updated": "2026-12-02 07:14:55",
   "period": "5y",
-  "data_points": 301,
+  "data_points": 302,
   "data": [
     {
       "date": "2025-09-19",
@@ -2412,6 +2412,14 @@
       "low": 8.14,
       "close": 8.43,
       "volume": 5300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 8.19,
+      "high": 8.25,
+      "low": 8.19,
+      "close": 8.25,
+      "volume": 3200
     }
   ]
 }

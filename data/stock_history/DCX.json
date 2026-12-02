@@ -1,9 +1,9 @@
 {
   "code": "DCX",
   "ticker": "DCX",
-  "last_updated": "2026-12-01 07:27:04",
+  "last_updated": "2026-12-02 07:27:07",
   "period": "5y",
-  "data_points": 1228,
+  "data_points": 1229,
   "data": [
     {
       "date": "2022-01-07",
@@ -9827,7 +9827,15 @@
       "high": 1.06,
       "low": 0.31,
       "close": 0.35,
-      "volume": 9827300
+      "volume": 9921000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.32,
+      "high": 0.32,
+      "low": 0.22,
+      "close": 0.3,
+      "volume": 1646200
     }
   ]
 }

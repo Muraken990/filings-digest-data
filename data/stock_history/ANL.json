@@ -1,9 +1,9 @@
 {
   "code": "ANL",
   "ticker": "ANL",
-  "last_updated": "2026-12-01 07:06:06",
+  "last_updated": "2026-12-02 07:06:08",
   "period": "5y",
-  "data_points": 795,
+  "data_points": 796,
   "data": [
     {
       "date": "2023-09-29",
@@ -6364,6 +6364,14 @@
       "low": 9.27,
       "close": 10.5,
       "volume": 121300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 10.5,
+      "high": 11.44,
+      "low": 10.5,
+      "close": 11.07,
+      "volume": 182300
     }
   ]
 }

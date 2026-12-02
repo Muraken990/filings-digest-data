@@ -1,18 +1,10 @@
 {
   "code": "CHCI",
   "ticker": "CHCI",
-  "last_updated": "2026-12-01 07:20:00",
+  "last_updated": "2026-12-02 07:20:06",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 4.89,
-      "high": 4.95,
-      "low": 4.82,
-      "close": 4.83,
-      "volume": 5200
-    },
     {
       "date": "2021-12-02",
       "open": 4.86,
@@ -10036,6 +10028,14 @@
       "low": 15.49,
       "close": 15.5,
       "volume": 27300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 15.54,
+      "high": 16.0,
+      "low": 15.25,
+      "close": 15.32,
+      "volume": 38200
     }
   ]
 }

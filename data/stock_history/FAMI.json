@@ -1,18 +1,10 @@
 {
   "code": "FAMI",
   "ticker": "FAMI",
-  "last_updated": "2026-12-01 07:35:10",
+  "last_updated": "2026-12-02 07:35:05",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 600.0,
-      "high": 600.0,
-      "low": 552.0,
-      "close": 552.0,
-      "volume": 16380
-    },
     {
       "date": "2021-12-02",
       "open": 600.0,
@@ -10036,6 +10028,14 @@
       "low": 0.1,
       "close": 0.11,
       "volume": 689200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.11,
+      "high": 0.11,
+      "low": 0.1,
+      "close": 0.11,
+      "volume": 207500
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "code": "DTST",
   "ticker": "DTST",
-  "last_updated": "2026-12-01 07:29:46",
+  "last_updated": "2026-12-02 07:29:43",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 3.63,
-      "high": 3.67,
-      "low": 3.42,
-      "close": 3.44,
-      "volume": 151500
-    },
     {
       "date": "2021-12-02",
       "open": 3.44,
@@ -10036,6 +10028,14 @@
       "low": 1.81,
       "close": 1.94,
       "volume": 11300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.98,
+      "high": 2.09,
+      "low": 1.88,
+      "close": 2.0,
+      "volume": 15100
     }
   ]
 }

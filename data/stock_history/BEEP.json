@@ -1,9 +1,9 @@
 {
   "code": "BEEP",
   "ticker": "BEEP",
-  "last_updated": "2026-12-01 07:12:10",
+  "last_updated": "2026-12-02 07:12:14",
   "period": "5y",
-  "data_points": 818,
+  "data_points": 819,
   "data": [
     {
       "date": "2023-08-28",
@@ -6548,6 +6548,14 @@
       "low": 2.1,
       "close": 2.14,
       "volume": 75100
+    },
+    {
+      "date": "2026-12-01",
+      "open": 2.11,
+      "high": 2.17,
+      "low": 2.08,
+      "close": 2.16,
+      "volume": 20400
     }
   ]
 }
