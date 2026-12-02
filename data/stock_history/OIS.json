@@ -1,18 +1,10 @@
 {
   "code": "OIS",
   "ticker": "OIS",
-  "last_updated": "2026-12-01 12:01:26",
+  "last_updated": "2026-12-02 10:04:03",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 5.29,
-      "high": 5.34,
-      "low": 4.78,
-      "close": 4.8,
-      "volume": 1485000
-    },
     {
       "date": "2021-12-02",
       "open": 4.79,
@@ -10036,6 +10028,14 @@
       "low": 7.97,
       "close": 8.04,
       "volume": 650600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 8.23,
+      "high": 8.37,
+      "low": 8.0,
+      "close": 8.0,
+      "volume": 517800
     }
   ]
 }

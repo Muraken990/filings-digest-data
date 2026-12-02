@@ -1,9 +1,9 @@
 {
   "code": "PAYP",
   "ticker": "PAYP",
-  "last_updated": "2026-12-01 12:04:04",
+  "last_updated": "2026-12-02 10:06:46",
   "period": "5y",
-  "data_points": 182,
+  "data_points": 183,
   "data": [
     {
       "date": "2026-03-12",
@@ -1460,6 +1460,14 @@
       "low": 13.18,
       "close": 13.38,
       "volume": 434700
+    },
+    {
+      "date": "2026-12-01",
+      "open": 13.38,
+      "high": 13.95,
+      "low": 13.38,
+      "close": 13.77,
+      "volume": 488400
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
   "code": "ITUB",
   "ticker": "ITUB",
-  "last_updated": "2026-12-01 11:41:25",
+  "last_updated": "2026-12-02 09:43:27",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-01",
-      "open": 2.59,
-      "high": 2.6,
-      "low": 2.48,
-      "close": 2.48,
-      "volume": 47343765
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-02",
@@ -10036,6 +10036,14 @@
       "low": 7.7,
       "close": 7.81,
       "volume": 30059100
+    },
+    {
+      "date": "2026-12-01",
+      "open": 7.68,
+      "high": 7.76,
+      "low": 7.52,
+      "close": 7.54,
+      "volume": 25408600
     }
   ]
 }

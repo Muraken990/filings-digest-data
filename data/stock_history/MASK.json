@@ -1,9 +1,9 @@
 {
   "code": "MASK",
   "ticker": "MASK",
-  "last_updated": "2026-12-01 11:49:17",
+  "last_updated": "2026-12-02 09:51:31",
   "period": "5y",
-  "data_points": 475,
+  "data_points": 476,
   "data": [
     {
       "date": "2025-01-08",
@@ -3804,6 +3804,14 @@
       "low": 1.6,
       "close": 1.66,
       "volume": 21600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.65,
+      "high": 1.77,
+      "low": 1.63,
+      "close": 1.68,
+      "volume": 9800
     }
   ]
 }

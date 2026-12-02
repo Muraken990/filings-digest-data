@@ -1,9 +1,9 @@
 {
   "code": "INR",
   "ticker": "INR",
-  "last_updated": "2026-12-01 11:39:42",
+  "last_updated": "2026-12-02 09:41:43",
   "period": "5y",
-  "data_points": 460,
+  "data_points": 461,
   "data": [
     {
       "date": "2025-01-31",
@@ -3684,6 +3684,14 @@
       "low": 11.56,
       "close": 11.8,
       "volume": 230600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 12.34,
+      "high": 12.75,
+      "low": 12.16,
+      "close": 12.27,
+      "volume": 390200
     }
   ]
 }

@@ -1,26 +1,10 @@
 {
   "code": "KGC",
   "ticker": "KGC",
-  "last_updated": "2026-12-01 11:43:14",
+  "last_updated": "2026-12-02 09:45:20",
   "period": "5y",
-  "data_points": 1255,
+  "data_points": 1254,
   "data": [
-    {
-      "date": "2021-11-30",
-      "open": null,
-      "high": null,
-      "low": null,
-      "close": null,
-      "volume": 0
-    },
-    {
-      "date": "2021-12-01",
-      "open": 5.6,
-      "high": 5.66,
-      "low": 5.35,
-      "close": 5.36,
-      "volume": 18804300
-    },
     {
       "date": "2021-12-02",
       "open": 5.35,
@@ -577,7 +561,7 @@
       "date": "2022-03-14",
       "open": 5.16,
       "high": 5.18,
-      "low": 4.83,
+      "low": 4.82,
       "close": 4.91,
       "volume": 26869200
     },
@@ -10044,6 +10028,14 @@
       "low": 19.32,
       "close": 19.45,
       "volume": 9816900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 19.71,
+      "high": 19.94,
+      "low": 19.06,
+      "close": 19.48,
+      "volume": 9231500
     }
   ]
 }

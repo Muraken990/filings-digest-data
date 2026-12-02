@@ -1,9 +1,9 @@
 {
   "code": "MENS",
   "ticker": "MENS",
-  "last_updated": "2026-12-01 11:50:58",
+  "last_updated": "2026-12-02 09:53:16",
   "period": "5y",
-  "data_points": 366,
+  "data_points": 367,
   "data": [
     {
       "date": "2025-06-17",
@@ -2932,6 +2932,14 @@
       "low": 1.82,
       "close": 2.04,
       "volume": 50200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 2.03,
+      "high": 2.16,
+      "low": 2.01,
+      "close": 2.1,
+      "volume": 40400
     }
   ]
 }

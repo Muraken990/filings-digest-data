@@ -1,9 +1,9 @@
 {
   "code": "NAMI",
   "ticker": "NAMI",
-  "last_updated": "2026-12-01 11:55:21",
+  "last_updated": "2026-12-02 09:57:46",
   "period": "5y",
-  "data_points": 496,
+  "data_points": 497,
   "data": [
     {
       "date": "2024-12-06",
@@ -3972,6 +3972,14 @@
       "low": 1.02,
       "close": 1.09,
       "volume": 45200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.09,
+      "high": 1.28,
+      "low": 1.09,
+      "close": 1.13,
+      "volume": 27200
     }
   ]
 }

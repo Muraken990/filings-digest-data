@@ -1,9 +1,9 @@
 {
   "code": "OFAL",
   "ticker": "OFAL",
-  "last_updated": "2026-12-01 12:01:23",
+  "last_updated": "2026-12-02 10:03:59",
   "period": "5y",
-  "data_points": 384,
+  "data_points": 385,
   "data": [
     {
       "date": "2025-05-21",
@@ -3076,6 +3076,14 @@
       "low": 1.73,
       "close": 1.78,
       "volume": 12700
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.73,
+      "high": 1.88,
+      "low": 1.73,
+      "close": 1.79,
+      "volume": 15000
     }
   ]
 }

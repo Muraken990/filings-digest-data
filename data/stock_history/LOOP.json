@@ -1,18 +1,10 @@
 {
   "code": "LOOP",
   "ticker": "LOOP",
-  "last_updated": "2026-12-01 11:47:33",
+  "last_updated": "2026-12-02 09:49:45",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 13.41,
-      "high": 14.0,
-      "low": 12.62,
-      "close": 12.75,
-      "volume": 120500
-    },
     {
       "date": "2021-12-02",
       "open": 12.63,
@@ -10035,7 +10027,15 @@
       "high": 0.13,
       "low": 0.1,
       "close": 0.12,
-      "volume": 3399600
+      "volume": 26360300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.16,
+      "high": 0.2,
+      "low": 0.15,
+      "close": 0.19,
+      "volume": 96243600
     }
   ]
 }

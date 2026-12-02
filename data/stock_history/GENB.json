@@ -1,9 +1,9 @@
 {
   "code": "GENB",
   "ticker": "GENB",
-  "last_updated": "2026-12-01 11:30:06",
+  "last_updated": "2026-12-02 09:31:51",
   "period": "5y",
-  "data_points": 191,
+  "data_points": 192,
   "data": [
     {
       "date": "2026-02-27",
@@ -1532,6 +1532,14 @@
       "low": 11.55,
       "close": 12.34,
       "volume": 646800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 12.31,
+      "high": 12.77,
+      "low": 12.13,
+      "close": 12.53,
+      "volume": 622700
     }
   ]
 }

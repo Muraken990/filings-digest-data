@@ -1,9 +1,9 @@
 {
   "code": "PBLS",
   "ticker": "PBLS",
-  "last_updated": "2026-12-01 12:04:06",
+  "last_updated": "2026-12-02 10:06:48",
   "period": "5y",
-  "data_points": 120,
+  "data_points": 121,
   "data": [
     {
       "date": "2026-06-10",
@@ -964,6 +964,14 @@
       "low": 33.07,
       "close": 35.73,
       "volume": 603400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 35.78,
+      "high": 36.99,
+      "low": 32.98,
+      "close": 36.71,
+      "volume": 835000
     }
   ]
 }

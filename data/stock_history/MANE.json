@@ -1,9 +1,9 @@
 {
   "code": "MANE",
   "ticker": "MANE",
-  "last_updated": "2026-12-01 11:49:16",
+  "last_updated": "2026-12-02 09:51:29",
   "period": "5y",
-  "data_points": 207,
+  "data_points": 208,
   "data": [
     {
       "date": "2026-02-04",
@@ -1660,6 +1660,14 @@
       "low": 127.79,
       "close": 131.22,
       "volume": 426500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 131.62,
+      "high": 137.39,
+      "low": 127.25,
+      "close": 136.49,
+      "volume": 562600
     }
   ]
 }

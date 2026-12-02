@@ -1,9 +1,9 @@
 {
   "code": "GRAN",
   "ticker": "GRAN",
-  "last_updated": "2026-12-01 11:32:42",
+  "last_updated": "2026-12-02 09:34:35",
   "period": "5y",
-  "data_points": 357,
+  "data_points": 358,
   "data": [
     {
       "date": "2025-07-01",
@@ -2860,6 +2860,14 @@
       "low": 1.22,
       "close": 1.4,
       "volume": 1400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1.4,
+      "high": 1.45,
+      "low": 1.36,
+      "close": 1.44,
+      "volume": 4400
     }
   ]
 }

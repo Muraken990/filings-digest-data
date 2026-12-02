@@ -1,9 +1,9 @@
 {
   "code": "OFRM",
   "ticker": "OFRM",
-  "last_updated": "2026-12-01 12:01:23",
+  "last_updated": "2026-12-02 10:04:00",
   "period": "5y",
-  "data_points": 205,
+  "data_points": 206,
   "data": [
     {
       "date": "2026-02-06",
@@ -1643,7 +1643,15 @@
       "high": 12.66,
       "low": 11.98,
       "close": 12.02,
-      "volume": 462500
+      "volume": 489700
+    },
+    {
+      "date": "2026-12-01",
+      "open": 12.0,
+      "high": 12.45,
+      "low": 11.75,
+      "close": 12.2,
+      "volume": 454500
     }
   ]
 }
