@@ -1,9 +1,9 @@
 {
   "code": "SPKL",
   "ticker": "SPKL",
-  "last_updated": "2026-12-01 12:23:37",
+  "last_updated": "2026-12-02 13:27:18",
   "period": "5y",
-  "data_points": 95,
+  "data_points": 96,
   "data": [
     {
       "date": "2026-07-17",
@@ -764,6 +764,14 @@
       "low": 11.6,
       "close": 11.77,
       "volume": 1800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 11.63,
+      "high": 11.63,
+      "low": 11.55,
+      "close": 11.55,
+      "volume": 17400
     }
   ]
 }

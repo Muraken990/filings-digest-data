@@ -1,9 +1,9 @@
 {
   "code": "RAIN",
   "ticker": "RAIN",
-  "last_updated": "2026-12-01 12:14:02",
+  "last_updated": "2026-12-02 13:17:42",
   "period": "5y",
-  "data_points": 479,
+  "data_points": 480,
   "data": [
     {
       "date": "2025-01-02",
@@ -3836,6 +3836,14 @@
       "low": 0.58,
       "close": 0.66,
       "volume": 225200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.66,
+      "high": 0.73,
+      "low": 0.64,
+      "close": 0.7,
+      "volume": 166300
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "WHLRL",
   "ticker": "WHLRL",
-  "last_updated": "2026-12-01 12:37:29",
+  "last_updated": "2026-12-02 13:41:12",
   "period": "5y",
-  "data_points": 1,
+  "data_points": 2,
   "data": [
     {
       "date": "2026-11-19",
@@ -12,6 +12,14 @@
       "low": 81.01,
       "close": 91.13,
       "volume": 2408
+    },
+    {
+      "date": "2026-12-01",
+      "open": 89.01,
+      "high": 89.36,
+      "low": 89.01,
+      "close": 89.36,
+      "volume": 205
     }
   ]
 }

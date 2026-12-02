@@ -1,9 +1,9 @@
 {
   "code": "TURB",
   "ticker": "TURB",
-  "last_updated": "2026-12-01 12:31:23",
+  "last_updated": "2026-12-02 13:35:06",
   "period": "5y",
-  "data_points": 800,
+  "data_points": 801,
   "data": [
     {
       "date": "2023-09-22",
@@ -6404,6 +6404,14 @@
       "low": 0.7,
       "close": 0.71,
       "volume": 54200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.71,
+      "high": 0.75,
+      "low": 0.68,
+      "close": 0.72,
+      "volume": 58800
     }
   ]
 }

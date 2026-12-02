@@ -1,9 +1,9 @@
 {
   "code": "RDAC",
   "ticker": "RDAC",
-  "last_updated": "2026-12-01 12:14:51",
+  "last_updated": "2026-12-02 13:18:31",
   "period": "5y",
-  "data_points": 500,
+  "data_points": 501,
   "data": [
     {
       "date": "2024-12-02",
@@ -4004,6 +4004,14 @@
       "low": 11.11,
       "close": 11.25,
       "volume": 900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 11.25,
+      "high": 11.25,
+      "low": 11.25,
+      "close": 11.25,
+      "volume": 1300
     }
   ]
 }

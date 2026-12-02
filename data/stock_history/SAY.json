@@ -1,9 +1,9 @@
 {
   "code": "SAY",
   "ticker": "SAY",
-  "last_updated": "2026-12-01 12:19:12",
+  "last_updated": "2026-12-02 13:22:52",
   "period": "5y",
-  "data_points": 991,
+  "data_points": 992,
   "data": [
     {
       "date": "2022-12-16",
@@ -7932,6 +7932,14 @@
       "low": 25.02,
       "close": 25.03,
       "volume": 13000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 25.04,
+      "high": 25.13,
+      "low": 25.03,
+      "close": 25.1,
+      "volume": 25100
     }
   ]
 }

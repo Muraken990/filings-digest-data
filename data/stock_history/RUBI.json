@@ -1,9 +1,9 @@
 {
   "code": "RUBI",
   "ticker": "RUBI",
-  "last_updated": "2026-12-01 12:17:31",
+  "last_updated": "2026-12-02 13:21:12",
   "period": "5y",
-  "data_points": 334,
+  "data_points": 335,
   "data": [
     {
       "date": "2025-08-04",
@@ -2675,7 +2675,15 @@
       "high": 0.53,
       "low": 0.49,
       "close": 0.52,
-      "volume": 265400
+      "volume": 294200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.49,
+      "high": 0.5,
+      "low": 0.47,
+      "close": 0.47,
+      "volume": 343600
     }
   ]
 }

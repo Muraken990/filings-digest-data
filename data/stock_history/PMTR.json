@@ -1,9 +1,9 @@
 {
   "code": "PMTR",
   "ticker": "PMTR",
-  "last_updated": "2026-12-01 12:10:34",
+  "last_updated": "2026-12-02 13:14:15",
   "period": "5y",
-  "data_points": 364,
+  "data_points": 365,
   "data": [
     {
       "date": "2025-06-20",
@@ -2916,6 +2916,14 @@
       "low": 10.5,
       "close": 10.52,
       "volume": 1400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 10.5,
+      "high": 10.51,
+      "low": 10.5,
+      "close": 10.51,
+      "volume": 590600
     }
   ]
 }

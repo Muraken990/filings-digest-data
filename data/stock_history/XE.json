@@ -1,9 +1,9 @@
 {
   "code": "XE",
   "ticker": "XE",
-  "last_updated": "2026-12-01 12:39:08",
+  "last_updated": "2026-12-02 13:42:55",
   "period": "5y",
-  "data_points": 152,
+  "data_points": 153,
   "data": [
     {
       "date": "2026-04-24",
@@ -1219,7 +1219,15 @@
       "high": 8.8,
       "low": 8.23,
       "close": 8.65,
-      "volume": 8285500
+      "volume": 8301600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 8.95,
+      "high": 9.73,
+      "low": 8.95,
+      "close": 9.41,
+      "volume": 6636100
     }
   ]
 }

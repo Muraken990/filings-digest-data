@@ -1,9 +1,9 @@
 {
   "code": "UCAR",
   "ticker": "UCAR",
-  "last_updated": "2026-12-01 12:32:14",
+  "last_updated": "2026-12-02 13:35:58",
   "period": "5y",
-  "data_points": 907,
+  "data_points": 908,
   "data": [
     {
       "date": "2023-04-20",
@@ -7260,6 +7260,14 @@
       "low": 3.14,
       "close": 3.26,
       "volume": 5000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 3.32,
+      "high": 3.32,
+      "low": 3.05,
+      "close": 3.3,
+      "volume": 10600
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
   "code": "RMBI",
   "ticker": "RMBI",
-  "last_updated": "2026-12-01 12:16:37",
+  "last_updated": "2026-12-02 13:20:17",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-01",
-      "open": 13.57,
-      "high": 13.57,
-      "low": 13.17,
-      "close": 13.21,
-      "volume": 7700
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-02",
@@ -1232,7 +1232,7 @@
     {
       "date": "2022-07-13",
       "open": 11.39,
-      "high": 11.59,
+      "high": 11.6,
       "low": 11.37,
       "close": 11.38,
       "volume": 8500
@@ -1272,7 +1272,7 @@
     {
       "date": "2022-07-20",
       "open": 11.59,
-      "high": 11.6,
+      "high": 11.59,
       "low": 11.27,
       "close": 11.27,
       "volume": 24400
@@ -10036,6 +10036,14 @@
       "low": 14.89,
       "close": 15.26,
       "volume": 89700
+    },
+    {
+      "date": "2026-12-01",
+      "open": 15.38,
+      "high": 15.39,
+      "low": 15.05,
+      "close": 15.17,
+      "volume": 81600
     }
   ]
 }

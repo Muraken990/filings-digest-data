@@ -1,9 +1,9 @@
 {
   "code": "STFS",
   "ticker": "STFS",
-  "last_updated": "2026-12-01 12:25:17",
+  "last_updated": "2026-12-02 13:29:00",
   "period": "5y",
-  "data_points": 535,
+  "data_points": 536,
   "data": [
     {
       "date": "2024-10-11",
@@ -4284,6 +4284,14 @@
       "low": 5.1,
       "close": 5.34,
       "volume": 665500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 5.34,
+      "high": 5.46,
+      "low": 5.24,
+      "close": 5.42,
+      "volume": 959800
     }
   ]
 }

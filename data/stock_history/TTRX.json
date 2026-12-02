@@ -1,9 +1,9 @@
 {
   "code": "TTRX",
   "ticker": "TTRX",
-  "last_updated": "2026-12-01 12:31:22",
+  "last_updated": "2026-12-02 13:35:05",
   "period": "5y",
-  "data_points": 288,
+  "data_points": 289,
   "data": [
     {
       "date": "2025-10-08",
@@ -2308,6 +2308,14 @@
       "low": 7.89,
       "close": 8.27,
       "volume": 125800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 8.4,
+      "high": 8.9,
+      "low": 8.03,
+      "close": 8.1,
+      "volume": 112300
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "VCX",
   "ticker": "VCX",
-  "last_updated": "2026-12-01 12:34:01",
+  "last_updated": "2026-12-02 13:37:44",
   "period": "5y",
-  "data_points": 177,
+  "data_points": 178,
   "data": [
     {
       "date": "2026-03-19",
@@ -1420,6 +1420,14 @@
       "low": 16.01,
       "close": 16.06,
       "volume": 533000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 16.2,
+      "high": 16.6,
+      "low": 16.05,
+      "close": 16.25,
+      "volume": 318500
     }
   ]
 }

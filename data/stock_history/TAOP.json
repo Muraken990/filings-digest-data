@@ -1,18 +1,10 @@
 {
   "code": "TAOP",
   "ticker": "TAOP",
-  "last_updated": "2026-12-01 12:27:02",
+  "last_updated": "2026-12-02 13:30:45",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": 912.0,
-      "high": 924.0,
-      "low": 858.0,
-      "close": 876.0,
-      "volume": 85
-    },
     {
       "date": "2021-12-02",
       "open": 867.0,
@@ -10035,7 +10027,15 @@
       "high": 0.2,
       "low": 0.18,
       "close": 0.19,
-      "volume": 144700
+      "volume": 158400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.18,
+      "high": 0.2,
+      "low": 0.17,
+      "close": 0.2,
+      "volume": 100300
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "STRK",
   "ticker": "STRK",
-  "last_updated": "2026-12-01 12:25:20",
+  "last_updated": "2026-12-02 13:29:03",
   "period": "5y",
-  "data_points": 459,
+  "data_points": 460,
   "data": [
     {
       "date": "2025-02-03",
@@ -3676,6 +3676,14 @@
       "low": 60.6,
       "close": 61.89,
       "volume": 188300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 63.88,
+      "high": 64.84,
+      "low": 62.75,
+      "close": 64.84,
+      "volume": 70200
     }
   ]
 }

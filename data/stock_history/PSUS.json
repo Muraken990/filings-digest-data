@@ -1,9 +1,9 @@
 {
   "code": "PSUS",
   "ticker": "PSUS",
-  "last_updated": "2026-12-01 12:12:20",
+  "last_updated": "2026-12-02 13:16:00",
   "period": "5y",
-  "data_points": 149,
+  "data_points": 150,
   "data": [
     {
       "date": "2026-04-29",
@@ -1196,6 +1196,14 @@
       "low": 35.8,
       "close": 36.61,
       "volume": 386100
+    },
+    {
+      "date": "2026-12-01",
+      "open": 36.82,
+      "high": 37.09,
+      "low": 36.5,
+      "close": 36.82,
+      "volume": 176400
     }
   ]
 }
