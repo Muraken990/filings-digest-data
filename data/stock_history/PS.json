@@ -1,9 +1,9 @@
 {
   "code": "PS",
   "ticker": "PS",
-  "last_updated": "2026-12-02 13:15:57",
+  "last_updated": "2026-12-03 12:01:51",
   "period": "5y",
-  "data_points": 150,
+  "data_points": 151,
   "data": [
     {
       "date": "2026-04-29",
@@ -1204,6 +1204,14 @@
       "low": 32.15,
       "close": 36.18,
       "volume": 1284200
+    },
+    {
+      "date": "2026-12-02",
+      "open": 35.41,
+      "high": 37.11,
+      "low": 35.0,
+      "close": 35.9,
+      "volume": 600600
     }
   ]
 }

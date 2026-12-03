@@ -1,9 +1,9 @@
 {
   "code": "WSE",
   "ticker": "WSE",
-  "last_updated": "2026-12-02 13:42:05",
+  "last_updated": "2026-12-03 12:28:00",
   "period": "5y",
-  "data_points": 142,
+  "data_points": 143,
   "data": [
     {
       "date": "2026-05-11",
@@ -1140,6 +1140,14 @@
       "low": 11.56,
       "close": 11.64,
       "volume": 1643100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 11.74,
+      "high": 11.97,
+      "low": 11.69,
+      "close": 11.83,
+      "volume": 2016500
     }
   ]
 }

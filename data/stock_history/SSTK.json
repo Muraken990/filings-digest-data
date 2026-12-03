@@ -1,26 +1,10 @@
 {
   "code": "SSTK",
   "ticker": "SSTK",
-  "last_updated": "2026-12-02 13:28:59",
+  "last_updated": "2026-12-03 12:14:51",
   "period": "5y",
-  "data_points": 1255,
+  "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-01",
-      "open": null,
-      "high": null,
-      "low": null,
-      "close": null,
-      "volume": 0
-    },
-    {
-      "date": "2021-12-02",
-      "open": 91.65,
-      "high": 93.54,
-      "low": 91.27,
-      "close": 93.51,
-      "volume": 217800
-    },
     {
       "date": "2021-12-03",
       "open": 93.81,
@@ -1112,7 +1096,7 @@
     {
       "date": "2022-06-21",
       "open": 44.23,
-      "high": 46.24,
+      "high": 46.23,
       "low": 44.23,
       "close": 44.5,
       "volume": 254000
@@ -2511,7 +2495,7 @@
     },
     {
       "date": "2023-03-02",
-      "open": 62.32,
+      "open": 62.31,
       "high": 63.87,
       "low": 62.29,
       "close": 63.37,
@@ -10044,6 +10028,14 @@
       "low": 2.1,
       "close": 2.28,
       "volume": 1116200
+    },
+    {
+      "date": "2026-12-02",
+      "open": 2.32,
+      "high": 2.35,
+      "low": 2.18,
+      "close": 2.2,
+      "volume": 812100
     }
   ]
 }

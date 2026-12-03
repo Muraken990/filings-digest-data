@@ -1,9 +1,9 @@
 {
   "code": "USDE",
   "ticker": "USDE",
-  "last_updated": "2026-12-02 13:36:53",
+  "last_updated": "2026-12-03 12:22:47",
   "period": "5y",
-  "data_points": 110,
+  "data_points": 111,
   "data": [
     {
       "date": "2026-06-26",
@@ -883,7 +883,15 @@
       "high": 4.62,
       "low": 4.27,
       "close": 4.4,
-      "volume": 1091400
+      "volume": 1103400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 4.22,
+      "high": 4.58,
+      "low": 4.17,
+      "close": 4.5,
+      "volume": 542100
     }
   ]
 }

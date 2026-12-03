@@ -1,17 +1,17 @@
 {
   "code": "TPR",
   "ticker": "TPR",
-  "last_updated": "2026-12-02 13:33:25",
+  "last_updated": "2026-12-03 12:19:17",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-02",
-      "open": 34.7,
-      "high": 36.49,
-      "low": 34.55,
-      "close": 36.29,
-      "volume": 4070100
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-03",
@@ -106,7 +106,7 @@
       "open": 35.92,
       "high": 35.92,
       "low": 34.23,
-      "close": 34.85,
+      "close": 34.86,
       "volume": 4363400
     },
     {
@@ -2313,7 +2313,7 @@
       "date": "2023-01-26",
       "open": 40.48,
       "high": 40.62,
-      "low": 39.78,
+      "low": 39.77,
       "close": 40.25,
       "volume": 2135900
     },
@@ -10036,6 +10036,14 @@
       "low": 130.48,
       "close": 132.86,
       "volume": 2598800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 133.39,
+      "high": 133.6,
+      "low": 130.48,
+      "close": 131.63,
+      "volume": 2027200
     }
   ]
 }

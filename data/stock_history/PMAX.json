@@ -1,9 +1,9 @@
 {
   "code": "PMAX",
   "ticker": "PMAX",
-  "last_updated": "2026-12-02 13:14:13",
+  "last_updated": "2026-12-03 12:00:07",
   "period": "5y",
-  "data_points": 562,
+  "data_points": 563,
   "data": [
     {
       "date": "2024-09-05",
@@ -4499,7 +4499,15 @@
       "high": 0.66,
       "low": 0.6,
       "close": 0.66,
-      "volume": 245700
+      "volume": 256300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 0.67,
+      "high": 0.71,
+      "low": 0.64,
+      "close": 0.68,
+      "volume": 249200
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "SCAG",
   "ticker": "SCAG",
-  "last_updated": "2026-12-02 13:22:55",
+  "last_updated": "2026-12-03 12:08:48",
   "period": "5y",
-  "data_points": 360,
+  "data_points": 361,
   "data": [
     {
       "date": "2025-06-27",
@@ -2884,6 +2884,14 @@
       "low": 1.04,
       "close": 1.09,
       "volume": 95000
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1.1,
+      "high": 1.18,
+      "low": 1.05,
+      "close": 1.13,
+      "volume": 108100
     }
   ]
 }

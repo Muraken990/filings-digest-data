@@ -1,9 +1,9 @@
 {
   "code": "PTRN",
   "ticker": "PTRN",
-  "last_updated": "2026-12-02 13:16:01",
+  "last_updated": "2026-12-03 12:01:55",
   "period": "5y",
-  "data_points": 302,
+  "data_points": 303,
   "data": [
     {
       "date": "2025-09-19",
@@ -2420,6 +2420,14 @@
       "low": 20.07,
       "close": 21.36,
       "volume": 799900
+    },
+    {
+      "date": "2026-12-02",
+      "open": 21.12,
+      "high": 24.32,
+      "low": 20.83,
+      "close": 23.75,
+      "volume": 2504200
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
   "code": "SU",
   "ticker": "SU",
-  "last_updated": "2026-12-02 13:29:51",
+  "last_updated": "2026-12-03 12:15:43",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-02",
-      "open": 19.72,
-      "high": 20.37,
-      "low": 19.38,
-      "close": 20.24,
-      "volume": 14351600
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-03",
@@ -10036,6 +10036,14 @@
       "low": 66.71,
       "close": 66.84,
       "volume": 3136200
+    },
+    {
+      "date": "2026-12-02",
+      "open": 67.48,
+      "high": 68.23,
+      "low": 67.44,
+      "close": 68.08,
+      "volume": 14685100
     }
   ]
 }

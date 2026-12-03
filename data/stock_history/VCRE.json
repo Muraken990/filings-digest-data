@@ -1,9 +1,9 @@
 {
   "code": "VCRE",
   "ticker": "VCRE",
-  "last_updated": "2026-12-02 13:37:44",
+  "last_updated": "2026-12-03 12:23:39",
   "period": "5y",
-  "data_points": 105,
+  "data_points": 106,
   "data": [
     {
       "date": "2026-07-06",
@@ -844,6 +844,14 @@
       "low": 11.23,
       "close": 11.38,
       "volume": 7700
+    },
+    {
+      "date": "2026-12-02",
+      "open": 11.81,
+      "high": 11.81,
+      "low": 11.81,
+      "close": 11.81,
+      "volume": 600
     }
   ]
 }

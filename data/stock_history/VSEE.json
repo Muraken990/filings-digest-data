@@ -1,9 +1,9 @@
 {
   "code": "VSEE",
   "ticker": "VSEE",
-  "last_updated": "2026-12-02 13:39:30",
+  "last_updated": "2026-12-03 12:25:24",
   "period": "5y",
-  "data_points": 1234,
+  "data_points": 1235,
   "data": [
     {
       "date": "2021-12-31",
@@ -9876,6 +9876,14 @@
       "low": 0.03,
       "close": 0.09,
       "volume": 6500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 0.1,
+      "high": 0.1,
+      "low": 0.05,
+      "close": 0.08,
+      "volume": 46300
     }
   ]
 }

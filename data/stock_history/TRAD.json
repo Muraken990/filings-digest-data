@@ -1,9 +1,9 @@
 {
   "code": "TRAD",
   "ticker": "TRAD",
-  "last_updated": "2026-12-02 13:33:26",
+  "last_updated": "2026-12-03 12:19:18",
   "period": "5y",
-  "data_points": 157,
+  "data_points": 158,
   "data": [
     {
       "date": "2026-04-20",
@@ -1260,6 +1260,14 @@
       "low": 10.11,
       "close": 10.13,
       "volume": 24400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 10.13,
+      "high": 10.13,
+      "low": 10.13,
+      "close": 10.13,
+      "volume": 0
     }
   ]
 }

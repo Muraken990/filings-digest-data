@@ -1,9 +1,9 @@
 {
   "code": "RWTQ",
   "ticker": "RWTQ",
-  "last_updated": "2026-12-02 13:21:14",
+  "last_updated": "2026-12-03 12:07:08",
   "period": "5y",
-  "data_points": 255,
+  "data_points": 256,
   "data": [
     {
       "date": "2025-11-25",
@@ -2044,6 +2044,14 @@
       "low": 20.06,
       "close": 20.3,
       "volume": 27700
+    },
+    {
+      "date": "2026-12-02",
+      "open": 20.31,
+      "high": 20.45,
+      "low": 20.3,
+      "close": 20.35,
+      "volume": 6000
     }
   ]
 }

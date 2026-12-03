@@ -1,9 +1,9 @@
 {
   "code": "TIC",
   "ticker": "TIC",
-  "last_updated": "2026-12-02 13:32:29",
+  "last_updated": "2026-12-03 12:18:22",
   "period": "5y",
-  "data_points": 450,
+  "data_points": 451,
   "data": [
     {
       "date": "2025-02-18",
@@ -3604,6 +3604,14 @@
       "low": 9.9,
       "close": 10.07,
       "volume": 1062300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 10.03,
+      "high": 10.32,
+      "low": 10.03,
+      "close": 10.23,
+      "volume": 1070500
     }
   ]
 }

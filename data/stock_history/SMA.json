@@ -1,9 +1,9 @@
 {
   "code": "SMA",
   "ticker": "SMA",
-  "last_updated": "2026-12-02 13:26:20",
+  "last_updated": "2026-12-03 12:12:14",
   "period": "5y",
-  "data_points": 419,
+  "data_points": 420,
   "data": [
     {
       "date": "2025-04-02",
@@ -176,7 +176,7 @@
     {
       "date": "2025-05-02",
       "open": 33.22,
-      "high": 33.69,
+      "high": 33.7,
       "low": 32.79,
       "close": 33.2,
       "volume": 442200
@@ -3356,6 +3356,14 @@
       "low": 38.82,
       "close": 39.2,
       "volume": 723200
+    },
+    {
+      "date": "2026-12-02",
+      "open": 39.32,
+      "high": 40.27,
+      "low": 39.22,
+      "close": 40.16,
+      "volume": 942300
     }
   ]
 }
