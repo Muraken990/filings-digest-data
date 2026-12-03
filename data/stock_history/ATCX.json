@@ -1,9 +1,9 @@
 {
   "code": "ATCX",
   "ticker": "ATCX",
-  "last_updated": "2026-12-02 07:08:44",
+  "last_updated": "2026-12-03 07:08:43",
   "period": "5y",
-  "data_points": 225,
+  "data_points": 226,
   "data": [
     {
       "date": "2026-01-09",
@@ -1804,6 +1804,14 @@
       "low": 1.28,
       "close": 1.36,
       "volume": 21500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1.4,
+      "high": 1.61,
+      "low": 1.4,
+      "close": 1.41,
+      "volume": 8300
     }
   ]
 }

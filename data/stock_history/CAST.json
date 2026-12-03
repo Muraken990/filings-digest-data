@@ -1,9 +1,9 @@
 {
   "code": "CAST",
   "ticker": "CAST",
-  "last_updated": "2026-12-02 07:17:31",
+  "last_updated": "2026-12-03 07:17:32",
   "period": "5y",
-  "data_points": 185,
+  "data_points": 186,
   "data": [
     {
       "date": "2026-03-10",
@@ -1483,7 +1483,15 @@
       "high": 0.89,
       "low": 0.83,
       "close": 0.86,
-      "volume": 189900
+      "volume": 229600
+    },
+    {
+      "date": "2026-12-02",
+      "open": 0.87,
+      "high": 0.89,
+      "low": 0.83,
+      "close": 0.86,
+      "volume": 110700
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "code": "CBUS",
   "ticker": "CBUS",
-  "last_updated": "2026-12-02 07:18:20",
+  "last_updated": "2026-12-03 07:18:22",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-02",
-      "open": 130.0,
-      "high": 132.5,
-      "low": 120.0,
-      "close": 122.0,
-      "volume": 4552
-    },
     {
       "date": "2021-12-03",
       "open": 122.5,
@@ -10036,6 +10028,14 @@
       "low": 1.15,
       "close": 1.18,
       "volume": 65200
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1.18,
+      "high": 1.27,
+      "low": 1.18,
+      "close": 1.2,
+      "volume": 164400
     }
   ]
 }

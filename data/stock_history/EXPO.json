@@ -1,17 +1,17 @@
 {
   "code": "EXPO",
   "ticker": "EXPO",
-  "last_updated": "2026-12-02 07:35:03",
+  "last_updated": "2026-12-03 07:34:59",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-02",
-      "open": 106.38,
-      "high": 111.82,
-      "low": 105.51,
-      "close": 111.73,
-      "volume": 192500
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-03",
@@ -1791,7 +1791,7 @@
     },
     {
       "date": "2022-10-21",
-      "open": 83.64,
+      "open": 83.65,
       "high": 85.71,
       "low": 82.85,
       "close": 85.1,
@@ -5728,7 +5728,7 @@
     {
       "date": "2024-10-08",
       "open": 109.51,
-      "high": 109.61,
+      "high": 109.62,
       "low": 108.36,
       "close": 108.58,
       "volume": 106700
@@ -7202,7 +7202,7 @@
       "open": 75.22,
       "high": 75.71,
       "low": 73.71,
-      "close": 73.92,
+      "close": 73.93,
       "volume": 243700
     },
     {
@@ -10036,6 +10036,14 @@
       "low": 89.87,
       "close": 90.92,
       "volume": 762100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 91.7,
+      "high": 93.79,
+      "low": 91.65,
+      "close": 93.34,
+      "volume": 404100
     }
   ]
 }

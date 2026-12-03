@@ -1,9 +1,9 @@
 {
   "code": "CUBWU",
   "ticker": "CUBWU",
-  "last_updated": "2026-12-02 07:25:23",
+  "last_updated": "2026-12-03 07:25:24",
   "period": "5y",
-  "data_points": 616,
+  "data_points": 617,
   "data": [
     {
       "date": "2024-06-18",
@@ -4927,11 +4927,19 @@
     },
     {
       "date": "2026-12-01",
+      "open": 14.79,
+      "high": 14.79,
+      "low": 11.0,
+      "close": 11.0,
+      "volume": 16477
+    },
+    {
+      "date": "2026-12-02",
       "open": null,
       "high": null,
       "low": null,
       "close": null,
-      "volume": 16647
+      "volume": 2020
     }
   ]
 }

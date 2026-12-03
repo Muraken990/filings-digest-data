@@ -1,9 +1,9 @@
 {
   "code": "AKTS",
   "ticker": "AKTS",
-  "last_updated": "2026-12-02 07:03:36",
+  "last_updated": "2026-12-03 07:03:36",
   "period": "5y",
-  "data_points": 225,
+  "data_points": 226,
   "data": [
     {
       "date": "2026-01-09",
@@ -1804,6 +1804,14 @@
       "low": 17.53,
       "close": 17.75,
       "volume": 222600
+    },
+    {
+      "date": "2026-12-02",
+      "open": 17.72,
+      "high": 18.7,
+      "low": 17.5,
+      "close": 18.11,
+      "volume": 477400
     }
   ]
 }

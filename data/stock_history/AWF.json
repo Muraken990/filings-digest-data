@@ -1,17 +1,17 @@
 {
   "code": "AWF",
   "ticker": "AWF",
-  "last_updated": "2026-12-02 07:09:39",
+  "last_updated": "2026-12-03 07:09:39",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-02",
-      "open": 8.27,
-      "high": 8.28,
-      "low": 8.16,
-      "close": 8.17,
-      "volume": 219400
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-03",
@@ -10036,6 +10036,14 @@
       "low": 9.42,
       "close": 9.42,
       "volume": 446100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 9.48,
+      "high": 9.51,
+      "low": 9.43,
+      "close": 9.48,
+      "volume": 369800
     }
   ]
 }

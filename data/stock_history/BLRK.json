@@ -1,9 +1,9 @@
 {
   "code": "BLRK",
   "ticker": "BLRK",
-  "last_updated": "2026-12-02 07:14:00",
+  "last_updated": "2026-12-03 07:13:58",
   "period": "5y",
-  "data_points": 210,
+  "data_points": 211,
   "data": [
     {
       "date": "2026-02-02",
@@ -1684,6 +1684,14 @@
       "low": 10.15,
       "close": 10.16,
       "volume": 16500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 10.16,
+      "high": 10.16,
+      "low": 10.15,
+      "close": 10.16,
+      "volume": 24500
     }
   ]
 }

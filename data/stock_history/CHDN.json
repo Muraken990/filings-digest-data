@@ -1,17 +1,17 @@
 {
   "code": "CHDN",
   "ticker": "CHDN",
-  "last_updated": "2026-12-02 07:20:07",
+  "last_updated": "2026-12-03 07:20:07",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-02",
-      "open": 107.9,
-      "high": 116.57,
-      "low": 107.5,
-      "close": 113.49,
-      "volume": 719000
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-03",
@@ -968,7 +968,7 @@
     {
       "date": "2022-05-25",
       "open": 88.48,
-      "high": 91.37,
+      "high": 91.38,
       "low": 88.48,
       "close": 90.53,
       "volume": 404200
@@ -3903,8 +3903,8 @@
     },
     {
       "date": "2023-11-09",
-      "open": 115.81,
-      "high": 115.81,
+      "open": 115.8,
+      "high": 115.8,
       "low": 113.36,
       "close": 115.28,
       "volume": 724600
@@ -5106,7 +5106,7 @@
       "open": 134.83,
       "high": 139.02,
       "low": 134.83,
-      "close": 138.9,
+      "close": 138.91,
       "volume": 480200
     },
     {
@@ -10036,6 +10036,14 @@
       "low": 92.93,
       "close": 94.17,
       "volume": 928400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 95.0,
+      "high": 95.0,
+      "low": 92.05,
+      "close": 93.4,
+      "volume": 1018000
     }
   ]
 }

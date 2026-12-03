@@ -1,9 +1,9 @@
 {
   "code": "CTHH",
   "ticker": "CTHH",
-  "last_updated": "2026-12-02 07:25:20",
+  "last_updated": "2026-12-03 07:25:21",
   "period": "5y",
-  "data_points": 116,
+  "data_points": 117,
   "data": [
     {
       "date": "2026-06-17",
@@ -932,6 +932,14 @@
       "low": 12.5,
       "close": 13.01,
       "volume": 31600
+    },
+    {
+      "date": "2026-12-02",
+      "open": 13.05,
+      "high": 13.5,
+      "low": 13.05,
+      "close": 13.32,
+      "volume": 29000
     }
   ]
 }

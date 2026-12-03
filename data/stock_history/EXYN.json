@@ -1,9 +1,9 @@
 {
   "code": "EXYN",
   "ticker": "EXYN",
-  "last_updated": "2026-12-02 07:35:03",
+  "last_updated": "2026-12-03 07:35:00",
   "period": "5y",
-  "data_points": 138,
+  "data_points": 139,
   "data": [
     {
       "date": "2026-05-15",
@@ -1107,7 +1107,15 @@
       "high": 1.16,
       "low": 0.66,
       "close": 0.7,
-      "volume": 802300
+      "volume": 814300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 0.72,
+      "high": 0.78,
+      "low": 0.65,
+      "close": 0.7,
+      "volume": 254400
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "code": "CAPS",
   "ticker": "CAPS",
-  "last_updated": "2026-12-02 07:17:30",
+  "last_updated": "2026-12-03 07:17:31",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-02",
-      "open": 17.25,
-      "high": 17.25,
-      "low": 17.25,
-      "close": 17.25,
-      "volume": 0
-    },
     {
       "date": "2021-12-03",
       "open": 17.25,
@@ -10036,6 +10028,14 @@
       "low": 1.44,
       "close": 1.46,
       "volume": 24500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1.62,
+      "high": 1.62,
+      "low": 1.35,
+      "close": 1.39,
+      "volume": 13300
     }
   ]
 }

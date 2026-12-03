@@ -1,9 +1,9 @@
 {
   "code": "AIB",
   "ticker": "AIB",
-  "last_updated": "2026-12-02 07:02:45",
+  "last_updated": "2026-12-03 07:02:45",
   "period": "5y",
-  "data_points": 180,
+  "data_points": 181,
   "data": [
     {
       "date": "2026-03-17",
@@ -1444,6 +1444,14 @@
       "low": 0.5,
       "close": 0.52,
       "volume": 751100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 0.52,
+      "high": 0.55,
+      "low": 0.51,
+      "close": 0.54,
+      "volume": 422900
     }
   ]
 }

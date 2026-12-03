@@ -1,9 +1,9 @@
 {
   "code": "DSC",
   "ticker": "DSC",
-  "last_updated": "2026-12-02 07:28:54",
+  "last_updated": "2026-12-03 07:28:56",
   "period": "5y",
-  "data_points": 111,
+  "data_points": 112,
   "data": [
     {
       "date": "2026-06-25",
@@ -892,6 +892,14 @@
       "low": 1.85,
       "close": 1.94,
       "volume": 21700
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1.93,
+      "high": 2.42,
+      "low": 1.78,
+      "close": 2.15,
+      "volume": 66000
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
   "code": "FLO",
   "ticker": "FLO",
-  "last_updated": "2026-12-02 07:36:51",
+  "last_updated": "2026-12-03 07:36:48",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-02",
-      "open": 20.03,
-      "high": 20.23,
-      "low": 19.93,
-      "close": 19.96,
-      "volume": 1234700
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-03",
@@ -10036,6 +10036,14 @@
       "low": 4.72,
       "close": 4.73,
       "volume": 12037100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 4.77,
+      "high": 4.8,
+      "low": 4.61,
+      "close": 4.62,
+      "volume": 10107800
     }
   ]
 }

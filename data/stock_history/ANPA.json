@@ -1,9 +1,9 @@
 {
   "code": "ANPA",
   "ticker": "ANPA",
-  "last_updated": "2026-12-02 07:06:09",
+  "last_updated": "2026-12-03 07:06:08",
   "period": "5y",
-  "data_points": 354,
+  "data_points": 355,
   "data": [
     {
       "date": "2025-07-08",
@@ -2836,6 +2836,14 @@
       "low": 0.96,
       "close": 1.08,
       "volume": 20500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1.2,
+      "high": 2.2,
+      "low": 0.89,
+      "close": 1.47,
+      "volume": 4312000
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "code": "BEEM",
   "ticker": "BEEM",
-  "last_updated": "2026-12-02 07:12:13",
+  "last_updated": "2026-12-03 07:12:12",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-02",
-      "open": 24.21,
-      "high": 24.97,
-      "low": 23.51,
-      "close": 24.19,
-      "volume": 234800
-    },
     {
       "date": "2021-12-03",
       "open": 24.33,
@@ -10035,7 +10027,15 @@
       "high": 0.64,
       "low": 0.56,
       "close": 0.63,
-      "volume": 251200
+      "volume": 261700
+    },
+    {
+      "date": "2026-12-02",
+      "open": 0.66,
+      "high": 0.66,
+      "low": 0.61,
+      "close": 0.63,
+      "volume": 382100
     }
   ]
 }
