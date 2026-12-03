@@ -1,9 +1,9 @@
 {
   "code": "NEWTP",
   "ticker": "NEWTP",
-  "last_updated": "2026-12-02 09:58:44",
+  "last_updated": "2026-12-03 09:58:03",
   "period": "5y",
-  "data_points": 326,
+  "data_points": 327,
   "data": [
     {
       "date": "2025-08-15",
@@ -2612,6 +2612,14 @@
       "low": 22.2,
       "close": 22.2,
       "volume": 800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 22.21,
+      "high": 22.5,
+      "low": 22.21,
+      "close": 22.48,
+      "volume": 3500
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "MDCX",
   "ticker": "MDCX",
-  "last_updated": "2026-12-02 09:52:26",
+  "last_updated": "2026-12-03 09:51:56",
   "period": "5y",
-  "data_points": 512,
+  "data_points": 513,
   "data": [
     {
       "date": "2024-11-14",
@@ -4100,6 +4100,14 @@
       "low": 1.43,
       "close": 1.54,
       "volume": 40300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1.54,
+      "high": 1.54,
+      "low": 1.43,
+      "close": 1.5,
+      "volume": 21600
     }
   ]
 }

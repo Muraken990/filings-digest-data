@@ -1,18 +1,10 @@
 {
   "code": "HELP",
   "ticker": "HELP",
-  "last_updated": "2026-12-02 09:36:22",
+  "last_updated": "2026-12-03 09:36:14",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-02",
-      "open": 54.34,
-      "high": 55.86,
-      "low": 51.3,
-      "close": 52.82,
-      "volume": 38376
-    },
     {
       "date": "2021-12-03",
       "open": 53.2,
@@ -10035,7 +10027,15 @@
       "high": 9.34,
       "low": 8.65,
       "close": 9.04,
-      "volume": 1321600
+      "volume": 1342800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 9.13,
+      "high": 9.31,
+      "low": 8.02,
+      "close": 8.76,
+      "volume": 8045600
     }
   ]
 }

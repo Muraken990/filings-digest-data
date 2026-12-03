@@ -1,9 +1,9 @@
 {
   "code": "NSRX",
   "ticker": "NSRX",
-  "last_updated": "2026-12-02 10:01:23",
+  "last_updated": "2026-12-03 10:00:35",
   "period": "5y",
-  "data_points": 328,
+  "data_points": 329,
   "data": [
     {
       "date": "2025-08-13",
@@ -2628,6 +2628,14 @@
       "low": 2.32,
       "close": 2.37,
       "volume": 12000
+    },
+    {
+      "date": "2026-12-02",
+      "open": 2.25,
+      "high": 2.45,
+      "low": 2.2,
+      "close": 2.45,
+      "volume": 1300
     }
   ]
 }

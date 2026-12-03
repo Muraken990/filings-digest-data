@@ -1,17 +1,17 @@
 {
   "code": "MLI",
   "ticker": "MLI",
-  "last_updated": "2026-12-02 09:54:14",
+  "last_updated": "2026-12-03 09:53:40",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-02",
-      "open": 12.99,
-      "high": 13.49,
-      "low": 12.99,
-      "close": 13.44,
-      "volume": 1079600
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-03",
@@ -6994,7 +6994,7 @@
       "open": 38.67,
       "high": 38.74,
       "low": 37.73,
-      "close": 37.9,
+      "close": 37.89,
       "volume": 1370800
     },
     {
@@ -10036,6 +10036,14 @@
       "low": 53.0,
       "close": 53.22,
       "volume": 1958800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 53.04,
+      "high": 53.98,
+      "low": 52.67,
+      "close": 53.2,
+      "volume": 1386600
     }
   ]
 }

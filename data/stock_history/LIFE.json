@@ -1,9 +1,9 @@
 {
   "code": "LIFE",
   "ticker": "LIFE",
-  "last_updated": "2026-12-02 09:48:51",
+  "last_updated": "2026-12-03 09:48:25",
   "period": "5y",
-  "data_points": 212,
+  "data_points": 213,
   "data": [
     {
       "date": "2026-01-29",
@@ -1700,6 +1700,14 @@
       "low": 33.25,
       "close": 33.99,
       "volume": 2194400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 33.9,
+      "high": 35.2,
+      "low": 33.22,
+      "close": 34.69,
+      "volume": 2138700
     }
   ]
 }

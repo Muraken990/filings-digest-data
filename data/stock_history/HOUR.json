@@ -1,9 +1,9 @@
 {
   "code": "HOUR",
   "ticker": "HOUR",
-  "last_updated": "2026-12-02 09:37:18",
+  "last_updated": "2026-12-03 09:37:08",
   "period": "5y",
-  "data_points": 1229,
+  "data_points": 1230,
   "data": [
     {
       "date": "2022-01-07",
@@ -9836,6 +9836,14 @@
       "low": 1.31,
       "close": 1.32,
       "volume": 8800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1.4,
+      "high": 1.42,
+      "low": 1.39,
+      "close": 1.41,
+      "volume": 14800
     }
   ]
 }

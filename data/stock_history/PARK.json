@@ -1,9 +1,9 @@
 {
   "code": "PARK",
   "ticker": "PARK",
-  "last_updated": "2026-12-02 10:06:44",
+  "last_updated": "2026-12-03 10:05:48",
   "period": "5y",
-  "data_points": 250,
+  "data_points": 251,
   "data": [
     {
       "date": "2025-12-03",
@@ -2004,6 +2004,14 @@
       "low": 16.9,
       "close": 17.75,
       "volume": 22300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 17.41,
+      "high": 18.98,
+      "low": 17.41,
+      "close": 18.73,
+      "volume": 14100
     }
   ]
 }

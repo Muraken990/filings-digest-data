@@ -1,9 +1,9 @@
 {
   "code": "NOMA",
   "ticker": "NOMA",
-  "last_updated": "2026-12-02 10:00:30",
+  "last_updated": "2026-12-03 09:59:46",
   "period": "5y",
-  "data_points": 271,
+  "data_points": 272,
   "data": [
     {
       "date": "2025-11-03",
@@ -2172,6 +2172,14 @@
       "low": 1.23,
       "close": 1.25,
       "volume": 15400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1.22,
+      "high": 1.41,
+      "low": 1.04,
+      "close": 1.37,
+      "volume": 43800
     }
   ]
 }

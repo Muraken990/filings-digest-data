@@ -1,9 +1,9 @@
 {
   "code": "GMRS",
   "ticker": "GMRS",
-  "last_updated": "2026-12-02 09:33:43",
+  "last_updated": "2026-12-03 09:33:34",
   "period": "5y",
-  "data_points": 140,
+  "data_points": 141,
   "data": [
     {
       "date": "2026-05-13",
@@ -1124,6 +1124,14 @@
       "low": 10.97,
       "close": 11.23,
       "volume": 949500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 11.4,
+      "high": 11.62,
+      "low": 11.06,
+      "close": 11.49,
+      "volume": 702100
     }
   ]
 }

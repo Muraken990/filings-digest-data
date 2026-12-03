@@ -1,9 +1,9 @@
 {
   "code": "KYIV",
   "ticker": "KYIV",
-  "last_updated": "2026-12-02 09:47:04",
+  "last_updated": "2026-12-03 09:46:41",
   "period": "5y",
-  "data_points": 500,
+  "data_points": 501,
   "data": [
     {
       "date": "2024-12-03",
@@ -4004,6 +4004,14 @@
       "low": 11.73,
       "close": 11.87,
       "volume": 243200
+    },
+    {
+      "date": "2026-12-02",
+      "open": 11.87,
+      "high": 11.87,
+      "low": 11.66,
+      "close": 11.8,
+      "volume": 200100
     }
   ]
 }

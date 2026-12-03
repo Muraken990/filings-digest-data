@@ -1,17 +1,25 @@
 {
   "code": "MFICL",
   "ticker": "MFICL",
-  "last_updated": "2026-12-02 09:53:19",
+  "last_updated": "2026-12-03 09:52:46",
   "period": "5y",
-  "data_points": 1,
+  "data_points": 2,
   "data": [
     {
       "date": "2026-12-01",
-      "open": 25.05,
-      "high": 25.05,
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
+    },
+    {
+      "date": "2026-12-02",
+      "open": 24.97,
+      "high": 25.0,
       "low": 24.97,
-      "close": 24.98,
-      "volume": 45771
+      "close": 25.0,
+      "volume": 12612
     }
   ]
 }

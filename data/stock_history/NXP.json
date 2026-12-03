@@ -1,17 +1,17 @@
 {
   "code": "NXP",
   "ticker": "NXP",
-  "last_updated": "2026-12-02 10:03:06",
+  "last_updated": "2026-12-03 10:02:17",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-02",
-      "open": 13.04,
-      "high": 13.11,
-      "low": 13.04,
-      "close": 13.08,
-      "volume": 28100
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-03",
@@ -5527,7 +5527,7 @@
     },
     {
       "date": "2024-09-03",
-      "open": 13.66,
+      "open": 13.65,
       "high": 13.66,
       "low": 13.57,
       "close": 13.61,
@@ -10036,6 +10036,14 @@
       "low": 12.91,
       "close": 13.04,
       "volume": 413500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 12.98,
+      "high": 13.02,
+      "low": 12.95,
+      "close": 12.95,
+      "volume": 327500
     }
   ]
 }
