@@ -1,9 +1,9 @@
 {
   "code": "PLYX",
   "ticker": "PLYX",
-  "last_updated": "2026-12-03 12:00:06",
+  "last_updated": "2026-12-04 12:00:06",
   "period": "5y",
-  "data_points": 211,
+  "data_points": 212,
   "data": [
     {
       "date": "2026-02-02",
@@ -1692,6 +1692,14 @@
       "low": 1.22,
       "close": 1.23,
       "volume": 24700
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1.21,
+      "high": 1.37,
+      "low": 1.21,
+      "close": 1.32,
+      "volume": 18500
     }
   ]
 }

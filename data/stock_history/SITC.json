@@ -1,18 +1,10 @@
 {
   "code": "SITC",
   "ticker": "SITC",
-  "last_updated": "2026-12-03 12:10:36",
+  "last_updated": "2026-12-04 12:10:38",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-03",
-      "open": 0.75,
-      "high": 0.76,
-      "low": 0.74,
-      "close": 0.75,
-      "volume": 1581548
-    },
     {
       "date": "2021-12-06",
       "open": 0.77,
@@ -10035,7 +10027,15 @@
       "high": 0.71,
       "low": 0.63,
       "close": 0.65,
-      "volume": 5108911
+      "volume": 5175311
+    },
+    {
+      "date": "2026-12-03",
+      "open": 0.68,
+      "high": 0.68,
+      "low": 0.64,
+      "close": 0.64,
+      "volume": 7173892
     }
   ]
 }

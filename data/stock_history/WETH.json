@@ -1,9 +1,9 @@
 {
   "code": "WETH",
   "ticker": "WETH",
-  "last_updated": "2026-12-03 12:27:04",
+  "last_updated": "2026-12-04 12:27:03",
   "period": "5y",
-  "data_points": 699,
+  "data_points": 700,
   "data": [
     {
       "date": "2024-02-21",
@@ -5596,6 +5596,14 @@
       "low": 0.75,
       "close": 0.84,
       "volume": 108700
+    },
+    {
+      "date": "2026-12-03",
+      "open": 0.81,
+      "high": 0.85,
+      "low": 0.8,
+      "close": 0.85,
+      "volume": 40600
     }
   ]
 }

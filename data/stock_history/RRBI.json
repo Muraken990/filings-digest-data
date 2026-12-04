@@ -1,17 +1,17 @@
 {
   "code": "RRBI",
   "ticker": "RRBI",
-  "last_updated": "2026-12-03 12:07:02",
+  "last_updated": "2026-12-04 12:07:02",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-03",
-      "open": 51.13,
-      "high": 51.13,
-      "low": 51.13,
-      "close": 51.13,
-      "volume": 2200
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-06",
@@ -7730,7 +7730,7 @@
       "open": 64.48,
       "high": 64.48,
       "low": 62.94,
-      "close": 63.06,
+      "close": 63.05,
       "volume": 12800
     },
     {
@@ -10036,6 +10036,14 @@
       "low": 100.85,
       "close": 100.86,
       "volume": 27600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 99.35,
+      "high": 100.0,
+      "low": 97.52,
+      "close": 98.92,
+      "volume": 109900
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "PODC",
   "ticker": "PODC",
-  "last_updated": "2026-12-03 12:00:11",
+  "last_updated": "2026-12-04 12:00:10",
   "period": "5y",
-  "data_points": 812,
+  "data_points": 813,
   "data": [
     {
       "date": "2023-09-08",
@@ -6500,6 +6500,14 @@
       "low": 1.6,
       "close": 1.66,
       "volume": 64000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1.65,
+      "high": 1.83,
+      "low": 1.65,
+      "close": 1.79,
+      "volume": 88200
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "SST",
   "ticker": "SST",
-  "last_updated": "2026-12-03 12:14:05",
+  "last_updated": "2026-12-04 12:14:06",
   "period": "5y",
-  "data_points": 2,
+  "data_points": 3,
   "data": [
     {
       "date": "2025-06-12",
@@ -19,7 +19,15 @@
       "high": 0.99,
       "low": 0.52,
       "close": 0.62,
-      "volume": 68683
+      "volume": 68684
+    },
+    {
+      "date": "2026-12-03",
+      "open": 0.56,
+      "high": 0.61,
+      "low": 0.26,
+      "close": 0.31,
+      "volume": 331582
     }
   ]
 }

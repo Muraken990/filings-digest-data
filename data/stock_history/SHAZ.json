@@ -1,9 +1,9 @@
 {
   "code": "SHAZ",
   "ticker": "SHAZ",
-  "last_updated": "2026-12-03 12:10:31",
+  "last_updated": "2026-12-04 12:10:32",
   "period": "5y",
-  "data_points": 200,
+  "data_points": 201,
   "data": [
     {
       "date": "2026-02-18",
@@ -1603,7 +1603,15 @@
       "high": 28.5,
       "low": 24.75,
       "close": 27.12,
-      "volume": 3605700
+      "volume": 3630600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 26.98,
+      "high": 28.88,
+      "low": 25.55,
+      "close": 26.7,
+      "volume": 3094600
     }
   ]
 }

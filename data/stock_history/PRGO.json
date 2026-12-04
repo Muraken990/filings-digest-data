@@ -1,26 +1,10 @@
 {
   "code": "PRGO",
   "ticker": "PRGO",
-  "last_updated": "2026-12-03 12:01:01",
+  "last_updated": "2026-12-04 12:01:01",
   "period": "5y",
-  "data_points": 1255,
+  "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-02",
-      "open": null,
-      "high": null,
-      "low": null,
-      "close": null,
-      "volume": 0
-    },
-    {
-      "date": "2021-12-03",
-      "open": 29.03,
-      "high": 29.25,
-      "low": 28.51,
-      "close": 28.72,
-      "volume": 1269800
-    },
     {
       "date": "2021-12-06",
       "open": 29.03,
@@ -6537,7 +6521,7 @@
       "date": "2025-03-06",
       "open": 25.85,
       "high": 26.1,
-      "low": 25.27,
+      "low": 25.28,
       "close": 25.45,
       "volume": 2504700
     },
@@ -10044,6 +10028,14 @@
       "low": 15.47,
       "close": 16.06,
       "volume": 1868700
+    },
+    {
+      "date": "2026-12-03",
+      "open": 15.89,
+      "high": 16.12,
+      "low": 15.69,
+      "close": 16.11,
+      "volume": 1853600
     }
   ]
 }

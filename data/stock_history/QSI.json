@@ -1,18 +1,10 @@
 {
   "code": "QSI",
   "ticker": "QSI",
-  "last_updated": "2026-12-03 12:02:47",
+  "last_updated": "2026-12-04 12:02:46",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-03",
-      "open": 6.08,
-      "high": 6.1,
-      "low": 5.57,
-      "close": 5.75,
-      "volume": 1187000
-    },
     {
       "date": "2021-12-06",
       "open": 5.71,
@@ -10035,7 +10027,15 @@
       "high": 1.1,
       "low": 0.99,
       "close": 1.06,
-      "volume": 3624200
+      "volume": 3669700
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1.09,
+      "high": 1.19,
+      "low": 1.08,
+      "close": 1.15,
+      "volume": 5485500
     }
   ]
 }

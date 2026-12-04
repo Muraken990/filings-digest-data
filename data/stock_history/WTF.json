@@ -1,9 +1,9 @@
 {
   "code": "WTF",
   "ticker": "WTF",
-  "last_updated": "2026-12-03 12:28:01",
+  "last_updated": "2026-12-04 12:28:00",
   "period": "5y",
-  "data_points": 421,
+  "data_points": 422,
   "data": [
     {
       "date": "2025-04-01",
@@ -3372,6 +3372,14 @@
       "low": 1.28,
       "close": 1.43,
       "volume": 9200
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1.31,
+      "high": 1.44,
+      "low": 1.27,
+      "close": 1.43,
+      "volume": 9600
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "PN",
   "ticker": "PN",
-  "last_updated": "2026-12-03 12:00:09",
+  "last_updated": "2026-12-04 12:00:08",
   "period": "5y",
-  "data_points": 441,
+  "data_points": 442,
   "data": [
     {
       "date": "2025-03-04",
@@ -3532,6 +3532,14 @@
       "low": 2.1,
       "close": 2.12,
       "volume": 12000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2.12,
+      "high": 2.13,
+      "low": 2.11,
+      "close": 2.11,
+      "volume": 17900
     }
   ]
 }

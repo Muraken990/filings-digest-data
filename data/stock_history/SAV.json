@@ -1,9 +1,9 @@
 {
   "code": "SAV",
   "ticker": "SAV",
-  "last_updated": "2026-12-03 12:07:59",
+  "last_updated": "2026-12-04 12:07:59",
   "period": "5y",
-  "data_points": 204,
+  "data_points": 205,
   "data": [
     {
       "date": "2026-02-11",
@@ -1636,6 +1636,14 @@
       "low": 23.8,
       "close": 23.82,
       "volume": 3400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 23.82,
+      "high": 23.87,
+      "low": 23.55,
+      "close": 23.7,
+      "volume": 27300
     }
   ]
 }

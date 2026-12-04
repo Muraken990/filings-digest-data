@@ -1,9 +1,9 @@
 {
   "code": "PMTU",
   "ticker": "PMTU",
-  "last_updated": "2026-12-03 12:00:08",
+  "last_updated": "2026-12-04 12:00:08",
   "period": "5y",
-  "data_points": 798,
+  "data_points": 799,
   "data": [
     {
       "date": "2023-09-28",
@@ -6388,6 +6388,14 @@
       "low": 25.28,
       "close": 25.33,
       "volume": 5500
+    },
+    {
+      "date": "2026-12-03",
+      "open": 25.33,
+      "high": 25.35,
+      "low": 25.22,
+      "close": 25.3,
+      "volume": 2000
     }
   ]
 }

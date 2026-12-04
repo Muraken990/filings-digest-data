@@ -1,9 +1,9 @@
 {
   "code": "TCBI",
   "ticker": "TCBI",
-  "last_updated": "2026-12-03 12:16:40",
+  "last_updated": "2026-12-04 12:16:41",
   "period": "5y",
-  "data_points": 7,
+  "data_points": 8,
   "data": [
     {
       "date": "2026-11-23",
@@ -60,6 +60,14 @@
       "low": 93.43,
       "close": 93.43,
       "volume": 350126
+    },
+    {
+      "date": "2026-12-03",
+      "open": 90.64,
+      "high": 93.02,
+      "low": 89.75,
+      "close": 90.94,
+      "volume": 729301
     }
   ]
 }

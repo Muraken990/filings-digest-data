@@ -1,9 +1,9 @@
 {
   "code": "TRAX",
   "ticker": "TRAX",
-  "last_updated": "2026-12-03 12:20:04",
+  "last_updated": "2026-12-04 12:20:04",
   "period": "5y",
-  "data_points": 168,
+  "data_points": 169,
   "data": [
     {
       "date": "2026-04-06",
@@ -1348,6 +1348,14 @@
       "low": 48.92,
       "close": 50.68,
       "volume": 599000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 50.45,
+      "high": 52.1,
+      "low": 48.97,
+      "close": 49.82,
+      "volume": 565600
     }
   ]
 }
