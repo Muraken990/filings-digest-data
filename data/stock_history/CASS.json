@@ -1,26 +1,10 @@
 {
   "code": "CASS",
   "ticker": "CASS",
-  "last_updated": "2026-12-03 07:17:33",
+  "last_updated": "2026-12-04 07:17:29",
   "period": "5y",
-  "data_points": 1255,
+  "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-02",
-      "open": null,
-      "high": null,
-      "low": null,
-      "close": null,
-      "volume": 0
-    },
-    {
-      "date": "2021-12-03",
-      "open": 36.43,
-      "high": 36.58,
-      "low": 36.0,
-      "close": 36.28,
-      "volume": 47200
-    },
     {
       "date": "2021-12-06",
       "open": 36.63,
@@ -10044,6 +10028,14 @@
       "low": 52.36,
       "close": 52.54,
       "volume": 47700
+    },
+    {
+      "date": "2026-12-03",
+      "open": 52.06,
+      "high": 52.1,
+      "low": 51.22,
+      "close": 51.42,
+      "volume": 47300
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "CBRS",
   "ticker": "CBRS",
-  "last_updated": "2026-12-03 07:18:21",
+  "last_updated": "2026-12-04 07:18:17",
   "period": "5y",
-  "data_points": 140,
+  "data_points": 141,
   "data": [
     {
       "date": "2026-05-14",
@@ -1123,7 +1123,15 @@
       "high": 125.28,
       "low": 113.23,
       "close": 122.29,
-      "volume": 12859000
+      "volume": 12916100
+    },
+    {
+      "date": "2026-12-03",
+      "open": 122.07,
+      "high": 131.3,
+      "low": 120.55,
+      "close": 128.03,
+      "volume": 9178000
     }
   ]
 }

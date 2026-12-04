@@ -1,9 +1,9 @@
 {
   "code": "CRMT",
   "ticker": "CRMT",
-  "last_updated": "2026-12-03 07:24:30",
+  "last_updated": "2026-12-04 07:24:27",
   "period": "5y",
-  "data_points": 2,
+  "data_points": 3,
   "data": [
     {
       "date": "2026-12-01",
@@ -19,7 +19,15 @@
       "high": 0.25,
       "low": 0.14,
       "close": 0.21,
-      "volume": 1416490
+      "volume": 1416990
+    },
+    {
+      "date": "2026-12-03",
+      "open": 0.2,
+      "high": 0.31,
+      "low": 0.2,
+      "close": 0.24,
+      "volume": 655088
     }
   ]
 }

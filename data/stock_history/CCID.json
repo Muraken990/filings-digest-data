@@ -1,9 +1,9 @@
 {
   "code": "CCID",
   "ticker": "CCID",
-  "last_updated": "2026-12-03 07:18:24",
+  "last_updated": "2026-12-04 07:18:20",
   "period": "5y",
-  "data_points": 278,
+  "data_points": 279,
   "data": [
     {
       "date": "2025-10-24",
@@ -2228,6 +2228,14 @@
       "low": 24.98,
       "close": 25.12,
       "volume": 200
+    },
+    {
+      "date": "2026-12-03",
+      "open": 25.06,
+      "high": 25.26,
+      "low": 25.06,
+      "close": 25.26,
+      "volume": 1700
     }
   ]
 }

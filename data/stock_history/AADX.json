@@ -1,9 +1,9 @@
 {
   "code": "AADX",
   "ticker": "AADX",
-  "last_updated": "2026-12-03 07:00:03",
+  "last_updated": "2026-12-04 07:00:04",
   "period": "5y",
-  "data_points": 127,
+  "data_points": 128,
   "data": [
     {
       "date": "2026-06-03",
@@ -1020,6 +1020,14 @@
       "low": 8.36,
       "close": 8.58,
       "volume": 2227000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 8.69,
+      "high": 8.91,
+      "low": 8.52,
+      "close": 8.65,
+      "volume": 1329900
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "ADAMO",
   "ticker": "ADAMO",
-  "last_updated": "2026-12-03 07:01:00",
+  "last_updated": "2026-12-04 07:01:01",
   "period": "5y",
-  "data_points": 223,
+  "data_points": 224,
   "data": [
     {
       "date": "2026-01-14",
@@ -1788,6 +1788,14 @@
       "low": 22.95,
       "close": 23.07,
       "volume": 13000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 23.15,
+      "high": 23.15,
+      "low": 23.08,
+      "close": 23.12,
+      "volume": 7100
     }
   ]
 }

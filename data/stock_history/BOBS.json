@@ -1,9 +1,9 @@
 {
   "code": "BOBS",
   "ticker": "BOBS",
-  "last_updated": "2026-12-03 07:14:50",
+  "last_updated": "2026-12-04 07:14:49",
   "period": "5y",
-  "data_points": 208,
+  "data_points": 209,
   "data": [
     {
       "date": "2026-02-05",
@@ -1668,6 +1668,14 @@
       "low": 19.35,
       "close": 20.14,
       "volume": 1220100
+    },
+    {
+      "date": "2026-12-03",
+      "open": 19.89,
+      "high": 20.59,
+      "low": 19.51,
+      "close": 20.58,
+      "volume": 526800
     }
   ]
 }

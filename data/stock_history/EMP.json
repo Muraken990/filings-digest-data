@@ -1,9 +1,9 @@
 {
   "code": "EMP",
   "ticker": "EMP",
-  "last_updated": "2026-12-03 07:32:20",
+  "last_updated": "2026-12-04 07:32:17",
   "period": "5y",
-  "data_points": 214,
+  "data_points": 215,
   "data": [
     {
       "date": "2026-01-28",
@@ -1716,6 +1716,14 @@
       "low": 18.2,
       "close": 18.49,
       "volume": 24000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 18.32,
+      "high": 18.48,
+      "low": 17.84,
+      "close": 17.95,
+      "volume": 21100
     }
   ]
 }

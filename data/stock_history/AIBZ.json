@@ -1,9 +1,9 @@
 {
   "code": "AIBZ",
   "ticker": "AIBZ",
-  "last_updated": "2026-12-03 07:02:45",
+  "last_updated": "2026-12-04 07:02:47",
   "period": "5y",
-  "data_points": 123,
+  "data_points": 124,
   "data": [
     {
       "date": "2026-06-09",
@@ -988,6 +988,14 @@
       "low": 2.5,
       "close": 2.7,
       "volume": 479600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2.51,
+      "high": 2.73,
+      "low": 2.47,
+      "close": 2.51,
+      "volume": 302000
     }
   ]
 }

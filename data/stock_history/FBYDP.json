@@ -1,9 +1,9 @@
 {
   "code": "FBYDP",
   "ticker": "FBYDP",
-  "last_updated": "2026-12-03 07:35:49",
+  "last_updated": "2026-12-04 07:35:44",
   "period": "5y",
-  "data_points": 34,
+  "data_points": 35,
   "data": [
     {
       "date": "2026-10-15",
@@ -271,11 +271,19 @@
     },
     {
       "date": "2026-12-02",
+      "open": 5.1,
+      "high": 6.47,
+      "low": 5.1,
+      "close": 6.31,
+      "volume": 2633
+    },
+    {
+      "date": "2026-12-03",
       "open": null,
       "high": null,
       "low": null,
       "close": null,
-      "volume": 2632
+      "volume": 647
     }
   ]
 }

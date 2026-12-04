@@ -1,9 +1,9 @@
 {
   "code": "CURR",
   "ticker": "CURR",
-  "last_updated": "2026-12-03 07:25:25",
+  "last_updated": "2026-12-04 07:25:22",
   "period": "5y",
-  "data_points": 565,
+  "data_points": 566,
   "data": [
     {
       "date": "2024-09-03",
@@ -4524,6 +4524,14 @@
       "low": 2.04,
       "close": 2.07,
       "volume": 1148300
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2.09,
+      "high": 2.25,
+      "low": 2.05,
+      "close": 2.24,
+      "volume": 1423200
     }
   ]
 }

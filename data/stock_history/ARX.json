@@ -1,9 +1,9 @@
 {
   "code": "ARX",
   "ticker": "ARX",
-  "last_updated": "2026-12-03 07:07:52",
+  "last_updated": "2026-12-04 07:07:52",
   "period": "5y",
-  "data_points": 343,
+  "data_points": 344,
   "data": [
     {
       "date": "2025-07-24",
@@ -2748,6 +2748,14 @@
       "low": 19.9,
       "close": 19.97,
       "volume": 583100
+    },
+    {
+      "date": "2026-12-03",
+      "open": 19.93,
+      "high": 20.03,
+      "low": 19.93,
+      "close": 20.0,
+      "volume": 1740600
     }
   ]
 }

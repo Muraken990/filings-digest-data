@@ -1,9 +1,9 @@
 {
   "code": "AVBC",
   "ticker": "AVBC",
-  "last_updated": "2026-12-03 07:09:36",
+  "last_updated": "2026-12-04 07:09:35",
   "period": "5y",
-  "data_points": 337,
+  "data_points": 338,
   "data": [
     {
       "date": "2025-08-01",
@@ -82,7 +82,7 @@
       "open": 14.33,
       "high": 14.53,
       "low": 14.27,
-      "close": 14.49,
+      "close": 14.5,
       "volume": 494800
     },
     {
@@ -2700,6 +2700,14 @@
       "low": 20.67,
       "close": 20.73,
       "volume": 74400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 20.63,
+      "high": 20.98,
+      "low": 20.5,
+      "close": 20.98,
+      "volume": 213800
     }
   ]
 }

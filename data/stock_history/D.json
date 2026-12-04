@@ -1,26 +1,10 @@
 {
   "code": "D",
   "ticker": "D",
-  "last_updated": "2026-12-03 07:26:18",
+  "last_updated": "2026-12-04 07:26:15",
   "period": "5y",
-  "data_points": 1255,
+  "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-02",
-      "open": null,
-      "high": null,
-      "low": null,
-      "close": null,
-      "volume": 0
-    },
-    {
-      "date": "2021-12-03",
-      "open": 58.15,
-      "high": 58.89,
-      "low": 57.41,
-      "close": 58.84,
-      "volume": 3673200
-    },
     {
       "date": "2021-12-06",
       "open": 59.13,
@@ -5937,7 +5921,7 @@
       "date": "2024-11-13",
       "open": 52.64,
       "high": 52.77,
-      "low": 51.09,
+      "low": 51.1,
       "close": 51.79,
       "volume": 6499800
     },
@@ -10044,6 +10028,14 @@
       "low": 69.02,
       "close": 69.94,
       "volume": 4342100
+    },
+    {
+      "date": "2026-12-03",
+      "open": 69.74,
+      "high": 70.26,
+      "low": 69.37,
+      "close": 69.83,
+      "volume": 5003500
     }
   ]
 }

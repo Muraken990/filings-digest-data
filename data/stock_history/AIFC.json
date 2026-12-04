@@ -1,18 +1,10 @@
 {
   "code": "AIFC",
   "ticker": "AIFC",
-  "last_updated": "2026-12-03 07:02:46",
+  "last_updated": "2026-12-04 07:02:47",
   "period": "5y",
   "data_points": 1254,
   "data": [
-    {
-      "date": "2021-12-03",
-      "open": 4.8,
-      "high": 4.8,
-      "low": 4.59,
-      "close": 4.63,
-      "volume": 26800
-    },
     {
       "date": "2021-12-06",
       "open": 4.63,
@@ -10035,7 +10027,15 @@
       "high": 0.13,
       "low": 0.11,
       "close": 0.11,
-      "volume": 953100
+      "volume": 980000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 0.11,
+      "high": 0.12,
+      "low": 0.09,
+      "close": 0.1,
+      "volume": 4950000
     }
   ]
 }
