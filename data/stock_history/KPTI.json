@@ -1,9 +1,9 @@
 {
   "code": "KPTI",
   "ticker": "KPTI",
-  "last_updated": "2026-12-03 09:45:50",
+  "last_updated": "2026-12-04 09:45:50",
   "period": "5y",
-  "data_points": 8,
+  "data_points": 9,
   "data": [
     {
       "date": "2026-11-11",
@@ -68,6 +68,14 @@
       "low": 0.01,
       "close": 0.01,
       "volume": 291658
+    },
+    {
+      "date": "2026-12-03",
+      "open": 0.01,
+      "high": 0.02,
+      "low": 0.01,
+      "close": 0.01,
+      "volume": 68962
     }
   ]
 }

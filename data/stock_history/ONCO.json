@@ -1,9 +1,9 @@
 {
   "code": "ONCO",
   "ticker": "ONCO",
-  "last_updated": "2026-12-03 10:04:01",
+  "last_updated": "2026-12-04 10:04:01",
   "period": "5y",
-  "data_points": 1201,
+  "data_points": 1202,
   "data": [
     {
       "date": "2022-02-18",
@@ -9611,7 +9611,15 @@
       "high": 2.75,
       "low": 2.5,
       "close": 2.53,
-      "volume": 229500
+      "volume": 250600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2.5,
+      "high": 2.51,
+      "low": 2.1,
+      "close": 2.14,
+      "volume": 317000
     }
   ]
 }

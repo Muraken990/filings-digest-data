@@ -1,9 +1,9 @@
 {
   "code": "LABT",
   "ticker": "LABT",
-  "last_updated": "2026-12-03 09:46:42",
+  "last_updated": "2026-12-04 09:46:42",
   "period": "5y",
-  "data_points": 155,
+  "data_points": 156,
   "data": [
     {
       "date": "2026-04-23",
@@ -1243,7 +1243,15 @@
       "high": 0.26,
       "low": 0.23,
       "close": 0.25,
-      "volume": 307000
+      "volume": 329600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 0.24,
+      "high": 0.25,
+      "low": 0.17,
+      "close": 0.18,
+      "volume": 1286000
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "HUBC",
   "ticker": "HUBC",
-  "last_updated": "2026-12-03 09:38:47",
+  "last_updated": "2026-12-04 09:38:47",
   "period": "5y",
-  "data_points": 1234,
+  "data_points": 1235,
   "data": [
     {
       "date": "2022-01-03",
@@ -9876,6 +9876,14 @@
       "low": 0.9,
       "close": 1.03,
       "volume": 131400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1.03,
+      "high": 1.12,
+      "low": 0.72,
+      "close": 0.86,
+      "volume": 2167400
     }
   ]
 }

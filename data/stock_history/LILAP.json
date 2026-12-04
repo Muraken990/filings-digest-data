@@ -1,9 +1,9 @@
 {
   "code": "LILAP",
   "ticker": "LILAP",
-  "last_updated": "2026-12-03 09:48:26",
+  "last_updated": "2026-12-04 09:48:25",
   "period": "5y",
-  "data_points": 129,
+  "data_points": 130,
   "data": [
     {
       "date": "2026-06-01",
@@ -1036,6 +1036,14 @@
       "low": 19.03,
       "close": 19.07,
       "volume": 47400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 19.02,
+      "high": 19.75,
+      "low": 19.02,
+      "close": 19.59,
+      "volume": 48400
     }
   ]
 }

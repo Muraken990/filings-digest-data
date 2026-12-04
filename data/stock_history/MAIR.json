@@ -1,9 +1,9 @@
 {
   "code": "MAIR",
   "ticker": "MAIR",
-  "last_updated": "2026-12-03 09:51:01",
+  "last_updated": "2026-12-04 09:51:00",
   "period": "5y",
-  "data_points": 160,
+  "data_points": 161,
   "data": [
     {
       "date": "2026-04-16",
@@ -1284,6 +1284,14 @@
       "low": 23.67,
       "close": 23.83,
       "volume": 1470200
+    },
+    {
+      "date": "2026-12-03",
+      "open": 23.95,
+      "high": 25.07,
+      "low": 23.95,
+      "close": 24.82,
+      "volume": 1500300
     }
   ]
 }

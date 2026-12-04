@@ -1,9 +1,9 @@
 {
   "code": "HBNB",
   "ticker": "HBNB",
-  "last_updated": "2026-12-03 09:36:10",
+  "last_updated": "2026-12-04 09:36:10",
   "period": "5y",
-  "data_points": 378,
+  "data_points": 379,
   "data": [
     {
       "date": "2025-06-03",
@@ -3028,6 +3028,14 @@
       "low": 4.54,
       "close": 4.58,
       "volume": 3400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 4.58,
+      "high": 4.58,
+      "low": 4.58,
+      "close": 4.58,
+      "volume": 0
     }
   ]
 }

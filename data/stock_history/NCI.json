@@ -1,9 +1,9 @@
 {
   "code": "NCI",
   "ticker": "NCI",
-  "last_updated": "2026-12-03 09:57:57",
+  "last_updated": "2026-12-04 09:57:55",
   "period": "5y",
-  "data_points": 656,
+  "data_points": 657,
   "data": [
     {
       "date": "2024-04-23",
@@ -5252,6 +5252,14 @@
       "low": 3.01,
       "close": 3.06,
       "volume": 5500
+    },
+    {
+      "date": "2026-12-03",
+      "open": 3.3,
+      "high": 3.39,
+      "low": 2.78,
+      "close": 3.16,
+      "volume": 10000
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
   "code": "NKE",
   "ticker": "NKE",
-  "last_updated": "2026-12-03 09:58:54",
+  "last_updated": "2026-12-04 09:58:52",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-03",
-      "open": 154.2,
-      "high": 155.51,
-      "low": 150.71,
-      "close": 153.85,
-      "volume": 4878500
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-06",
@@ -1073,7 +1073,7 @@
       "date": "2022-06-15",
       "open": 101.85,
       "high": 104.17,
-      "low": 100.99,
+      "low": 100.98,
       "close": 103.01,
       "volume": 4828700
     },
@@ -3578,7 +3578,7 @@
       "open": 89.19,
       "high": 90.08,
       "low": 88.44,
-      "close": 89.63,
+      "close": 89.62,
       "volume": 7075300
     },
     {
@@ -10036,6 +10036,14 @@
       "low": 35.24,
       "close": 35.46,
       "volume": 15751600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 34.75,
+      "high": 36.18,
+      "low": 34.59,
+      "close": 36.07,
+      "volume": 22478500
     }
   ]
 }

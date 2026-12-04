@@ -1,17 +1,17 @@
 {
   "code": "NSP",
   "ticker": "NSP",
-  "last_updated": "2026-12-03 10:00:35",
+  "last_updated": "2026-12-04 10:00:35",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-03",
-      "open": 95.81,
-      "high": 95.94,
-      "low": 94.03,
-      "close": 95.21,
-      "volume": 181200
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "volume": 0
     },
     {
       "date": "2021-12-06",
@@ -2753,7 +2753,7 @@
       "date": "2023-04-18",
       "open": 108.78,
       "high": 109.63,
-      "low": 107.34,
+      "low": 107.33,
       "close": 109.51,
       "volume": 268500
     },
@@ -5408,7 +5408,7 @@
     {
       "date": "2024-08-13",
       "open": 79.81,
-      "high": 81.22,
+      "high": 81.21,
       "low": 79.29,
       "close": 81.14,
       "volume": 147500
@@ -10036,6 +10036,14 @@
       "low": 47.64,
       "close": 49.83,
       "volume": 292200
+    },
+    {
+      "date": "2026-12-03",
+      "open": 48.84,
+      "high": 49.79,
+      "low": 48.26,
+      "close": 49.51,
+      "volume": 437700
     }
   ]
 }

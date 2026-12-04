@@ -1,9 +1,9 @@
 {
   "code": "MINE",
   "ticker": "MINE",
-  "last_updated": "2026-12-03 09:53:36",
+  "last_updated": "2026-12-04 09:53:35",
   "period": "5y",
-  "data_points": 215,
+  "data_points": 216,
   "data": [
     {
       "date": "2026-01-27",
@@ -1724,6 +1724,14 @@
       "low": 1.9,
       "close": 1.97,
       "volume": 30900
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2.01,
+      "high": 2.07,
+      "low": 1.96,
+      "close": 2.03,
+      "volume": 45600
     }
   ]
 }

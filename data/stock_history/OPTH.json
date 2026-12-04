@@ -1,9 +1,9 @@
 {
   "code": "OPTH",
   "ticker": "OPTH",
-  "last_updated": "2026-12-03 10:04:05",
+  "last_updated": "2026-12-04 10:04:05",
   "period": "5y",
-  "data_points": 136,
+  "data_points": 137,
   "data": [
     {
       "date": "2026-05-20",
@@ -1092,6 +1092,14 @@
       "low": 2.0,
       "close": 2.0,
       "volume": 14800
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2.01,
+      "high": 2.44,
+      "low": 2.0,
+      "close": 2.34,
+      "volume": 29400
     }
   ]
 }

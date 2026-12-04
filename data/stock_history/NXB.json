@@ -1,9 +1,9 @@
 {
   "code": "NXB",
   "ticker": "NXB",
-  "last_updated": "2026-12-03 10:01:30",
+  "last_updated": "2026-12-04 10:01:30",
   "period": "5y",
-  "data_points": 264,
+  "data_points": 265,
   "data": [
     {
       "date": "2025-11-13",
@@ -2116,6 +2116,14 @@
       "low": 1.1,
       "close": 1.2,
       "volume": 21500
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1.13,
+      "high": 1.21,
+      "low": 1.13,
+      "close": 1.14,
+      "volume": 9300
     }
   ]
 }

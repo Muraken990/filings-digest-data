@@ -1,9 +1,9 @@
 {
   "code": "OPI",
   "ticker": "OPI",
-  "last_updated": "2026-12-03 10:04:04",
+  "last_updated": "2026-12-04 10:04:03",
   "period": "5y",
-  "data_points": 116,
+  "data_points": 117,
   "data": [
     {
       "date": "2026-06-18",
@@ -932,6 +932,14 @@
       "low": 12.88,
       "close": 12.97,
       "volume": 36200
+    },
+    {
+      "date": "2026-12-03",
+      "open": 13.03,
+      "high": 13.31,
+      "low": 12.69,
+      "close": 13.23,
+      "volume": 74500
     }
   ]
 }

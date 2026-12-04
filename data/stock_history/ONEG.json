@@ -1,9 +1,9 @@
 {
   "code": "ONEG",
   "ticker": "ONEG",
-  "last_updated": "2026-12-03 10:04:01",
+  "last_updated": "2026-12-04 10:04:01",
   "period": "5y",
-  "data_points": 482,
+  "data_points": 483,
   "data": [
     {
       "date": "2024-12-31",
@@ -3860,6 +3860,14 @@
       "low": 1.15,
       "close": 1.15,
       "volume": 69400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1.16,
+      "high": 1.19,
+      "low": 1.13,
+      "close": 1.17,
+      "volume": 75200
     }
   ]
 }

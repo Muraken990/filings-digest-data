@@ -1,9 +1,9 @@
 {
   "code": "PFSA",
   "ticker": "PFSA",
-  "last_updated": "2026-12-03 10:07:32",
+  "last_updated": "2026-12-04 10:07:33",
   "period": "5y",
-  "data_points": 352,
+  "data_points": 353,
   "data": [
     {
       "date": "2025-07-11",
@@ -2820,6 +2820,14 @@
       "low": 2.06,
       "close": 2.13,
       "volume": 28900
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2.08,
+      "high": 2.1,
+      "low": 1.95,
+      "close": 1.96,
+      "volume": 31600
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "PAPL",
   "ticker": "PAPL",
-  "last_updated": "2026-12-03 10:05:48",
+  "last_updated": "2026-12-04 10:05:48",
   "period": "5y",
-  "data_points": 97,
+  "data_points": 98,
   "data": [
     {
       "date": "2026-07-17",
@@ -780,6 +780,14 @@
       "low": 0.5,
       "close": 0.5,
       "volume": 13700
+    },
+    {
+      "date": "2026-12-03",
+      "open": 0.52,
+      "high": 0.53,
+      "low": 0.48,
+      "close": 0.53,
+      "volume": 21800
     }
   ]
 }
