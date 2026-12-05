@@ -1,9 +1,9 @@
 {
   "code": "ELLA",
   "ticker": "ELLA",
-  "last_updated": "2026-12-04 07:31:28",
+  "last_updated": "2026-12-05 07:31:30",
   "period": "5y",
-  "data_points": 168,
+  "data_points": 169,
   "data": [
     {
       "date": "2026-04-07",
@@ -1348,6 +1348,14 @@
       "low": 25.05,
       "close": 25.05,
       "volume": 4500
+    },
+    {
+      "date": "2026-12-04",
+      "open": 25.1,
+      "high": 25.1,
+      "low": 25.05,
+      "close": 25.05,
+      "volume": 1200
     }
   ]
 }

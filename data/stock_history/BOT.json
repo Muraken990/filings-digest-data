@@ -1,9 +1,9 @@
 {
   "code": "BOT",
   "ticker": "BOT",
-  "last_updated": "2026-12-04 07:14:51",
+  "last_updated": "2026-12-05 07:14:54",
   "period": "5y",
-  "data_points": 144,
+  "data_points": 145,
   "data": [
     {
       "date": "2026-05-11",
@@ -1156,6 +1156,14 @@
       "low": 22.22,
       "close": 22.98,
       "volume": 433100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 22.17,
+      "high": 22.17,
+      "low": 19.28,
+      "close": 19.57,
+      "volume": 416700
     }
   ]
 }

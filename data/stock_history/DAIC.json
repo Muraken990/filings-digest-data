@@ -1,9 +1,9 @@
 {
   "code": "DAIC",
   "ticker": "DAIC",
-  "last_updated": "2026-12-04 07:26:15",
+  "last_updated": "2026-12-05 07:26:15",
   "period": "5y",
-  "data_points": 366,
+  "data_points": 367,
   "data": [
     {
       "date": "2025-06-23",
@@ -2932,6 +2932,14 @@
       "low": 0.41,
       "close": 0.5,
       "volume": 238700
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.5,
+      "high": 0.51,
+      "low": 0.48,
+      "close": 0.48,
+      "volume": 66500
     }
   ]
 }

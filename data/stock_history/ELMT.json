@@ -1,9 +1,9 @@
 {
   "code": "ELMT",
   "ticker": "ELMT",
-  "last_updated": "2026-12-04 07:31:29",
+  "last_updated": "2026-12-05 07:31:31",
   "period": "5y",
-  "data_points": 156,
+  "data_points": 157,
   "data": [
     {
       "date": "2026-04-23",
@@ -1251,7 +1251,15 @@
       "high": 20.14,
       "low": 19.32,
       "close": 19.61,
-      "volume": 625100
+      "volume": 638200
+    },
+    {
+      "date": "2026-12-04",
+      "open": 18.87,
+      "high": 19.62,
+      "low": 18.48,
+      "close": 18.87,
+      "volume": 309600
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "FMFC",
   "ticker": "FMFC",
-  "last_updated": "2026-12-04 07:37:30",
+  "last_updated": "2026-12-05 07:37:33",
   "period": "5y",
-  "data_points": 364,
+  "data_points": 365,
   "data": [
     {
       "date": "2025-06-25",
@@ -2915,7 +2915,15 @@
       "high": 1.35,
       "low": 1.07,
       "close": 1.31,
-      "volume": 1065800
+      "volume": 1076800
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.08,
+      "high": 1.2,
+      "low": 1.02,
+      "close": 1.06,
+      "volume": 216400
     }
   ]
 }

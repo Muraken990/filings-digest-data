@@ -1,9 +1,9 @@
 {
   "code": "CRE",
   "ticker": "CRE",
-  "last_updated": "2026-12-04 07:24:25",
+  "last_updated": "2026-12-05 07:24:25",
   "period": "5y",
-  "data_points": 345,
+  "data_points": 346,
   "data": [
     {
       "date": "2025-07-23",
@@ -2764,6 +2764,14 @@
       "low": 2.4,
       "close": 2.42,
       "volume": 4200
+    },
+    {
+      "date": "2026-12-04",
+      "open": 2.48,
+      "high": 2.48,
+      "low": 2.3,
+      "close": 2.4,
+      "volume": 6000
     }
   ]
 }

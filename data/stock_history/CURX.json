@@ -1,9 +1,9 @@
 {
   "code": "CURX",
   "ticker": "CURX",
-  "last_updated": "2026-12-04 07:25:22",
+  "last_updated": "2026-12-05 07:25:22",
   "period": "5y",
-  "data_points": 321,
+  "data_points": 322,
   "data": [
     {
       "date": "2025-08-26",
@@ -2572,6 +2572,14 @@
       "low": 3.74,
       "close": 3.92,
       "volume": 28300
+    },
+    {
+      "date": "2026-12-04",
+      "open": 3.95,
+      "high": 4.19,
+      "low": 3.95,
+      "close": 4.11,
+      "volume": 1600
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "CARL",
   "ticker": "CARL",
-  "last_updated": "2026-12-04 07:17:28",
+  "last_updated": "2026-12-05 07:17:29",
   "period": "5y",
-  "data_points": 345,
+  "data_points": 346,
   "data": [
     {
       "date": "2025-07-23",
@@ -2764,6 +2764,14 @@
       "low": 21.83,
       "close": 23.93,
       "volume": 243500
+    },
+    {
+      "date": "2026-12-04",
+      "open": 23.59,
+      "high": 25.83,
+      "low": 23.59,
+      "close": 25.7,
+      "volume": 342700
     }
   ]
 }

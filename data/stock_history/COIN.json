@@ -1,9 +1,9 @@
 {
   "code": "COIN",
   "ticker": "COIN",
-  "last_updated": "2026-12-04 07:22:46",
+  "last_updated": "2026-12-05 07:22:46",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-06",
@@ -10035,7 +10035,15 @@
       "high": 101.69,
       "low": 95.43,
       "close": 97.38,
-      "volume": 25007100
+      "volume": 25124200
+    },
+    {
+      "date": "2026-12-04",
+      "open": 95.4,
+      "high": 98.08,
+      "low": 90.67,
+      "close": 91.32,
+      "volume": 15640800
     }
   ]
 }

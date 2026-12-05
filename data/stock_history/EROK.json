@@ -1,9 +1,9 @@
 {
   "code": "EROK",
   "ticker": "EROK",
-  "last_updated": "2026-12-04 07:33:12",
+  "last_updated": "2026-12-05 07:33:14",
   "period": "5y",
-  "data_points": 141,
+  "data_points": 142,
   "data": [
     {
       "date": "2026-05-14",
@@ -1132,6 +1132,14 @@
       "low": 22.13,
       "close": 22.57,
       "volume": 503600
+    },
+    {
+      "date": "2026-12-04",
+      "open": 21.96,
+      "high": 23.41,
+      "low": 21.96,
+      "close": 23.17,
+      "volume": 345000
     }
   ]
 }

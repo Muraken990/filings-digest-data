@@ -1,9 +1,9 @@
 {
   "code": "FRBT",
   "ticker": "FRBT",
-  "last_updated": "2026-12-04 07:38:21",
+  "last_updated": "2026-12-05 07:38:24",
   "period": "5y",
-  "data_points": 122,
+  "data_points": 123,
   "data": [
     {
       "date": "2026-06-11",
@@ -980,6 +980,14 @@
       "low": 17.68,
       "close": 17.75,
       "volume": 189900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 17.76,
+      "high": 18.11,
+      "low": 17.59,
+      "close": 18.05,
+      "volume": 127700
     }
   ]
 }

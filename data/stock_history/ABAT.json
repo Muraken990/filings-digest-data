@@ -1,9 +1,9 @@
 {
   "code": "ABAT",
   "ticker": "ABAT",
-  "last_updated": "2026-12-04 07:00:06",
+  "last_updated": "2026-12-05 07:00:06",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-06",
@@ -10035,7 +10035,15 @@
       "high": 1.02,
       "low": 0.95,
       "close": 0.98,
-      "volume": 2486300
+      "volume": 2500000
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.98,
+      "high": 1.0,
+      "low": 0.9,
+      "close": 0.9,
+      "volume": 2865500
     }
   ]
 }

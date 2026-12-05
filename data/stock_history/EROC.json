@@ -1,9 +1,9 @@
 {
   "code": "EROC",
   "ticker": "EROC",
-  "last_updated": "2026-12-04 07:33:12",
+  "last_updated": "2026-12-05 07:33:14",
   "period": "5y",
-  "data_points": 123,
+  "data_points": 124,
   "data": [
     {
       "date": "2026-06-10",
@@ -987,7 +987,15 @@
       "high": 8.58,
       "low": 7.47,
       "close": 7.92,
-      "volume": 7680600
+      "volume": 7694900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 7.62,
+      "high": 7.69,
+      "low": 7.11,
+      "close": 7.28,
+      "volume": 3324000
     }
   ]
 }

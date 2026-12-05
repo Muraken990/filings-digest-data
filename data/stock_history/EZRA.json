@@ -1,9 +1,9 @@
 {
   "code": "EZRA",
   "ticker": "EZRA",
-  "last_updated": "2026-12-04 07:34:55",
+  "last_updated": "2026-12-05 07:34:57",
   "period": "5y",
-  "data_points": 12,
+  "data_points": 13,
   "data": [
     {
       "date": "2026-11-02",
@@ -99,7 +99,15 @@
       "high": 2.09,
       "low": 1.76,
       "close": 1.92,
-      "volume": 157417
+      "volume": 158323
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.97,
+      "high": 1.97,
+      "low": 1.77,
+      "close": 1.89,
+      "volume": 37277
     }
   ]
 }

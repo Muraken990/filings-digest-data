@@ -1,9 +1,9 @@
 {
   "code": "CALC",
   "ticker": "CALC",
-  "last_updated": "2026-12-04 07:17:26",
+  "last_updated": "2026-12-05 07:17:27",
   "period": "5y",
-  "data_points": 872,
+  "data_points": 873,
   "data": [
     {
       "date": "2023-06-14",
@@ -6980,6 +6980,14 @@
       "low": 1.32,
       "close": 1.53,
       "volume": 154000
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.54,
+      "high": 1.61,
+      "low": 1.45,
+      "close": 1.46,
+      "volume": 50600
     }
   ]
 }

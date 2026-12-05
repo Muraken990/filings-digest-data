@@ -1,9 +1,9 @@
 {
   "code": "CTOR",
   "ticker": "CTOR",
-  "last_updated": "2026-12-04 07:25:19",
+  "last_updated": "2026-12-05 07:25:19",
   "period": "5y",
-  "data_points": 1000,
+  "data_points": 1001,
   "data": [
     {
       "date": "2022-12-08",
@@ -8004,6 +8004,14 @@
       "low": 0.56,
       "close": 0.59,
       "volume": 1801300
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.59,
+      "high": 0.6,
+      "low": 0.52,
+      "close": 0.57,
+      "volume": 245700
     }
   ]
 }

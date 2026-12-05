@@ -1,9 +1,9 @@
 {
   "code": "CNTN",
   "ticker": "CNTN",
-  "last_updated": "2026-12-04 07:22:43",
+  "last_updated": "2026-12-05 07:22:43",
   "period": "5y",
-  "data_points": 1228,
+  "data_points": 1229,
   "data": [
     {
       "date": "2022-01-12",
@@ -9828,6 +9828,14 @@
       "low": 1.22,
       "close": 1.24,
       "volume": 666300
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.23,
+      "high": 1.25,
+      "low": 1.13,
+      "close": 1.2,
+      "volume": 753000
     }
   ]
 }

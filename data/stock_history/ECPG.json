@@ -1,9 +1,9 @@
 {
   "code": "ECPG",
   "ticker": "ECPG",
-  "last_updated": "2026-12-04 07:30:34",
+  "last_updated": "2026-12-05 07:30:34",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-06",
@@ -10036,6 +10036,14 @@
       "low": 99.96,
       "close": 100.56,
       "volume": 208900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 101.95,
+      "high": 103.22,
+      "low": 100.77,
+      "close": 102.49,
+      "volume": 127600
     }
   ]
 }

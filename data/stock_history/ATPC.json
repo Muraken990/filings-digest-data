@@ -1,9 +1,9 @@
 {
   "code": "ATPC",
   "ticker": "ATPC",
-  "last_updated": "2026-12-04 07:08:46",
+  "last_updated": "2026-12-05 07:08:49",
   "period": "5y",
-  "data_points": 812,
+  "data_points": 813,
   "data": [
     {
       "date": "2023-09-11",
@@ -6500,6 +6500,14 @@
       "low": 1.13,
       "close": 1.23,
       "volume": 30100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.17,
+      "high": 1.27,
+      "low": 1.15,
+      "close": 1.15,
+      "volume": 12000
     }
   ]
 }

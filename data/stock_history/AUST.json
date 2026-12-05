@@ -1,9 +1,9 @@
 {
   "code": "AUST",
   "ticker": "AUST",
-  "last_updated": "2026-12-04 07:08:49",
+  "last_updated": "2026-12-05 07:08:52",
   "period": "5y",
-  "data_points": 1151,
+  "data_points": 1152,
   "data": [
     {
       "date": "2022-05-04",
@@ -9212,6 +9212,14 @@
       "low": 0.55,
       "close": 0.6,
       "volume": 16900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.61,
+      "high": 0.62,
+      "low": 0.57,
+      "close": 0.59,
+      "volume": 32200
     }
   ]
 }

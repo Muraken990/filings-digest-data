@@ -1,9 +1,9 @@
 {
   "code": "ACTU",
   "ticker": "ACTU",
-  "last_updated": "2026-12-04 07:00:59",
+  "last_updated": "2026-12-05 07:01:00",
   "period": "5y",
-  "data_points": 580,
+  "data_points": 581,
   "data": [
     {
       "date": "2024-08-13",
@@ -4644,6 +4644,14 @@
       "low": 0.22,
       "close": 0.23,
       "volume": 291100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.23,
+      "high": 0.25,
+      "low": 0.22,
+      "close": 0.22,
+      "volume": 225600
     }
   ]
 }

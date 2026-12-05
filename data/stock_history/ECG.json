@@ -1,9 +1,9 @@
 {
   "code": "ECG",
   "ticker": "ECG",
-  "last_updated": "2026-12-04 07:30:33",
+  "last_updated": "2026-12-05 07:30:33",
   "period": "5y",
-  "data_points": 527,
+  "data_points": 528,
   "data": [
     {
       "date": "2024-10-28",
@@ -4220,6 +4220,14 @@
       "low": 92.5,
       "close": 93.81,
       "volume": 539800
+    },
+    {
+      "date": "2026-12-04",
+      "open": 90.57,
+      "high": 91.41,
+      "low": 86.51,
+      "close": 88.4,
+      "volume": 550100
     }
   ]
 }

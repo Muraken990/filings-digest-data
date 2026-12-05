@@ -1,9 +1,9 @@
 {
   "code": "BWIV",
   "ticker": "BWIV",
-  "last_updated": "2026-12-04 07:16:35",
+  "last_updated": "2026-12-05 07:16:35",
   "period": "5y",
-  "data_points": 144,
+  "data_points": 145,
   "data": [
     {
       "date": "2026-05-11",
@@ -1156,6 +1156,14 @@
       "low": 10.01,
       "close": 10.01,
       "volume": 100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 10.05,
+      "high": 10.05,
+      "low": 10.03,
+      "close": 10.04,
+      "volume": 506300
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "BUSEP",
   "ticker": "BUSEP",
-  "last_updated": "2026-12-04 07:16:32",
+  "last_updated": "2026-12-05 07:16:33",
   "period": "5y",
-  "data_points": 392,
+  "data_points": 393,
   "data": [
     {
       "date": "2025-05-14",
@@ -3140,6 +3140,14 @@
       "low": 25.12,
       "close": 25.23,
       "volume": 18700
+    },
+    {
+      "date": "2026-12-04",
+      "open": 25.19,
+      "high": 25.3,
+      "low": 25.19,
+      "close": 25.25,
+      "volume": 11200
     }
   ]
 }

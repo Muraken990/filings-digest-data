@@ -1,9 +1,9 @@
 {
   "code": "ACRV",
   "ticker": "ACRV",
-  "last_updated": "2026-12-04 07:00:59",
+  "last_updated": "2026-12-05 07:00:59",
   "period": "5y",
-  "data_points": 1016,
+  "data_points": 1017,
   "data": [
     {
       "date": "2022-11-15",
@@ -8132,6 +8132,14 @@
       "low": 1.03,
       "close": 1.04,
       "volume": 268400
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.05,
+      "high": 1.07,
+      "low": 0.97,
+      "close": 0.99,
+      "volume": 525200
     }
   ]
 }

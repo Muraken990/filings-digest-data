@@ -1,9 +1,9 @@
 {
   "code": "CHAR",
   "ticker": "CHAR",
-  "last_updated": "2026-12-04 07:20:05",
+  "last_updated": "2026-12-05 07:20:04",
   "period": "5y",
-  "data_points": 506,
+  "data_points": 507,
   "data": [
     {
       "date": "2024-11-26",
@@ -4052,6 +4052,14 @@
       "low": 11.02,
       "close": 11.04,
       "volume": 8400
+    },
+    {
+      "date": "2026-12-04",
+      "open": 11.03,
+      "high": 11.03,
+      "low": 11.0,
+      "close": 11.03,
+      "volume": 4600
     }
   ]
 }
