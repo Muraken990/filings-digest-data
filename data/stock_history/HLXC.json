@@ -1,9 +1,9 @@
 {
   "code": "HLXC",
   "ticker": "HLXC",
-  "last_updated": "2026-12-04 09:37:06",
+  "last_updated": "2026-12-05 11:07:25",
   "period": "5y",
-  "data_points": 218,
+  "data_points": 219,
   "data": [
     {
       "date": "2026-01-23",
@@ -1748,6 +1748,14 @@
       "low": 10.32,
       "close": 10.32,
       "volume": 0
+    },
+    {
+      "date": "2026-12-04",
+      "open": 10.25,
+      "high": 10.32,
+      "low": 10.25,
+      "close": 10.29,
+      "volume": 5500
     }
   ]
 }

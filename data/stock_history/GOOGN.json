@@ -1,9 +1,9 @@
 {
   "code": "GOOGN",
   "ticker": "GOOGN",
-  "last_updated": "2026-12-04 09:33:38",
+  "last_updated": "2026-12-05 11:03:58",
   "period": "5y",
-  "data_points": 128,
+  "data_points": 129,
   "data": [
     {
       "date": "2026-06-03",
@@ -1028,6 +1028,14 @@
       "low": 42.26,
       "close": 42.52,
       "volume": 327300
+    },
+    {
+      "date": "2026-12-04",
+      "open": 42.37,
+      "high": 42.75,
+      "low": 41.66,
+      "close": 41.9,
+      "volume": 615500
     }
   ]
 }

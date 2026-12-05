@@ -1,9 +1,9 @@
 {
   "code": "JAN",
   "ticker": "JAN",
-  "last_updated": "2026-12-04 09:43:12",
+  "last_updated": "2026-12-05 11:13:31",
   "period": "5y",
-  "data_points": 179,
+  "data_points": 180,
   "data": [
     {
       "date": "2026-03-20",
@@ -1436,6 +1436,14 @@
       "low": 33.72,
       "close": 35.0,
       "volume": 3256800
+    },
+    {
+      "date": "2026-12-04",
+      "open": 35.3,
+      "high": 35.4,
+      "low": 34.9,
+      "close": 35.2,
+      "volume": 2274100
     }
   ]
 }

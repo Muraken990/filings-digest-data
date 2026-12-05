@@ -1,9 +1,9 @@
 {
   "code": "NWS",
   "ticker": "NWS",
-  "last_updated": "2026-12-04 10:01:30",
+  "last_updated": "2026-12-05 11:31:44",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-06",
@@ -10036,6 +10036,14 @@
       "low": 28.25,
       "close": 28.91,
       "volume": 942600
+    },
+    {
+      "date": "2026-12-04",
+      "open": 29.24,
+      "high": 29.71,
+      "low": 29.24,
+      "close": 29.43,
+      "volume": 1424200
     }
   ]
 }

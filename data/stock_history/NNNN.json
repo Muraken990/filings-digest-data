@@ -1,9 +1,9 @@
 {
   "code": "NNNN",
   "ticker": "NNNN",
-  "last_updated": "2026-12-04 09:59:42",
+  "last_updated": "2026-12-05 11:29:57",
   "period": "5y",
-  "data_points": 451,
+  "data_points": 452,
   "data": [
     {
       "date": "2025-02-19",
@@ -3612,6 +3612,14 @@
       "low": 3.4,
       "close": 3.62,
       "volume": 20500
+    },
+    {
+      "date": "2026-12-04",
+      "open": 3.64,
+      "high": 4.03,
+      "low": 3.38,
+      "close": 3.67,
+      "volume": 104500
     }
   ]
 }

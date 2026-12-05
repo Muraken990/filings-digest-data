@@ -1,9 +1,9 @@
 {
   "code": "HVII",
   "ticker": "HVII",
-  "last_updated": "2026-12-04 09:38:49",
+  "last_updated": "2026-12-05 11:09:09",
   "period": "5y",
-  "data_points": 98,
+  "data_points": 99,
   "data": [
     {
       "date": "2026-07-17",
@@ -788,6 +788,14 @@
       "low": 0.59,
       "close": 0.63,
       "volume": 29700
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.63,
+      "high": 0.64,
+      "low": 0.58,
+      "close": 0.64,
+      "volume": 35600
     }
   ]
 }

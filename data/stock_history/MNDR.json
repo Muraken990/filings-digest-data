@@ -1,9 +1,9 @@
 {
   "code": "MNDR",
   "ticker": "MNDR",
-  "last_updated": "2026-12-04 09:54:27",
+  "last_updated": "2026-12-05 11:24:43",
   "period": "5y",
-  "data_points": 666,
+  "data_points": 667,
   "data": [
     {
       "date": "2024-04-10",
@@ -5331,7 +5331,15 @@
       "high": 1.09,
       "low": 0.9,
       "close": 1.06,
-      "volume": 361600
+      "volume": 405600
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.99,
+      "high": 1.03,
+      "low": 0.86,
+      "close": 0.87,
+      "volume": 215600
     }
   ]
 }

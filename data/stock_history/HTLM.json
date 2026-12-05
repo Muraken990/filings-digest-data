@@ -1,9 +1,9 @@
 {
   "code": "HTLM",
   "ticker": "HTLM",
-  "last_updated": "2026-12-04 09:38:01",
+  "last_updated": "2026-12-05 11:08:20",
   "period": "5y",
-  "data_points": 546,
+  "data_points": 547,
   "data": [
     {
       "date": "2024-10-01",
@@ -4372,6 +4372,14 @@
       "low": 0.98,
       "close": 1.0,
       "volume": 8000
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.86,
+      "high": 1.02,
+      "low": 0.86,
+      "close": 1.02,
+      "volume": 500
     }
   ]
 }

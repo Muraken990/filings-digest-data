@@ -1,9 +1,9 @@
 {
   "code": "PLCE",
   "ticker": "PLCE",
-  "last_updated": "2026-12-04 10:08:25",
+  "last_updated": "2026-12-05 11:38:40",
   "period": "5y",
-  "data_points": 98,
+  "data_points": 99,
   "data": [
     {
       "date": "2026-07-17",
@@ -788,6 +788,14 @@
       "low": 0.17,
       "close": 0.21,
       "volume": 54800
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.21,
+      "high": 0.21,
+      "low": 0.15,
+      "close": 0.17,
+      "volume": 138200
     }
   ]
 }

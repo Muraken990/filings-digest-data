@@ -1,9 +1,9 @@
 {
   "code": "MACI",
   "ticker": "MACI",
-  "last_updated": "2026-12-04 09:50:59",
+  "last_updated": "2026-12-05 11:21:17",
   "period": "5y",
-  "data_points": 98,
+  "data_points": 99,
   "data": [
     {
       "date": "2026-07-17",
@@ -787,7 +787,15 @@
       "high": 0.47,
       "low": 0.39,
       "close": 0.46,
-      "volume": 1270100
+      "volume": 19663700
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.47,
+      "high": 1.83,
+      "low": 1.05,
+      "close": 1.24,
+      "volume": 195177200
     }
   ]
 }
