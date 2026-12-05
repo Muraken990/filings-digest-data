@@ -1,9 +1,9 @@
 {
   "code": "TACH",
   "ticker": "TACH",
-  "last_updated": "2026-12-04 12:16:37",
+  "last_updated": "2026-12-05 12:16:32",
   "period": "5y",
-  "data_points": 380,
+  "data_points": 381,
   "data": [
     {
       "date": "2025-06-02",
@@ -3044,6 +3044,14 @@
       "low": 10.61,
       "close": 10.62,
       "volume": 648900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 10.63,
+      "high": 10.63,
+      "low": 10.63,
+      "close": 10.63,
+      "volume": 2600
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "PTOR",
   "ticker": "PTOR",
-  "last_updated": "2026-12-04 12:01:54",
+  "last_updated": "2026-12-05 12:01:54",
   "period": "5y",
-  "data_points": 183,
+  "data_points": 184,
   "data": [
     {
       "date": "2026-03-16",
@@ -1468,6 +1468,14 @@
       "low": 9.99,
       "close": 10.01,
       "volume": 16900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 10.01,
+      "high": 10.01,
+      "low": 10.01,
+      "close": 10.01,
+      "volume": 2700
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "TEAM",
   "ticker": "TEAM",
-  "last_updated": "2026-12-04 12:17:30",
+  "last_updated": "2026-12-05 12:17:25",
   "period": "5y",
-  "data_points": 1254,
+  "data_points": 1255,
   "data": [
     {
       "date": "2021-12-06",
@@ -10031,11 +10031,19 @@
     },
     {
       "date": "2026-12-03",
-      "open": null,
-      "high": null,
-      "low": null,
-      "close": null,
-      "volume": 3213438
+      "open": 141.44,
+      "high": 142.62,
+      "low": 137.05,
+      "close": 142.33,
+      "volume": 3214800
+    },
+    {
+      "date": "2026-12-04",
+      "open": 142.3,
+      "high": 144.77,
+      "low": 135.5,
+      "close": 136.45,
+      "volume": 3030900
     }
   ]
 }

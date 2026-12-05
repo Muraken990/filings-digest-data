@@ -1,9 +1,9 @@
 {
   "code": "SWMR",
   "ticker": "SWMR",
-  "last_updated": "2026-12-04 12:15:48",
+  "last_updated": "2026-12-05 12:15:43",
   "period": "5y",
-  "data_points": 182,
+  "data_points": 183,
   "data": [
     {
       "date": "2026-03-17",
@@ -1459,7 +1459,15 @@
       "high": 8.75,
       "low": 8.12,
       "close": 8.32,
-      "volume": 340600
+      "volume": 360100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 8.15,
+      "high": 8.32,
+      "low": 7.26,
+      "close": 7.37,
+      "volume": 551500
     }
   ]
 }

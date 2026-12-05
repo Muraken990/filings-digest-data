@@ -1,9 +1,9 @@
 {
   "code": "PMTV",
   "ticker": "PMTV",
-  "last_updated": "2026-12-04 12:00:08",
+  "last_updated": "2026-12-05 12:00:08",
   "period": "5y",
-  "data_points": 453,
+  "data_points": 454,
   "data": [
     {
       "date": "2025-02-14",
@@ -3628,6 +3628,14 @@
       "low": 23.73,
       "close": 23.76,
       "volume": 14600
+    },
+    {
+      "date": "2026-12-04",
+      "open": 23.77,
+      "high": 24.18,
+      "low": 23.76,
+      "close": 23.86,
+      "volume": 69000
     }
   ]
 }

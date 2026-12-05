@@ -1,9 +1,9 @@
 {
   "code": "PMI",
   "ticker": "PMI",
-  "last_updated": "2026-12-04 12:00:07",
+  "last_updated": "2026-12-05 12:00:07",
   "period": "5y",
-  "data_points": 318,
+  "data_points": 319,
   "data": [
     {
       "date": "2025-08-29",
@@ -2548,6 +2548,14 @@
       "low": 5.74,
       "close": 6.04,
       "volume": 26400
+    },
+    {
+      "date": "2026-12-04",
+      "open": 6.0,
+      "high": 6.0,
+      "low": 5.8,
+      "close": 5.8,
+      "volume": 6900
     }
   ]
 }

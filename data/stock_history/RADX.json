@@ -1,9 +1,9 @@
 {
   "code": "RADX",
   "ticker": "RADX",
-  "last_updated": "2026-12-04 12:03:34",
+  "last_updated": "2026-12-05 12:03:34",
   "period": "5y",
-  "data_points": 500,
+  "data_points": 501,
   "data": [
     {
       "date": "2024-12-05",
@@ -4004,6 +4004,14 @@
       "low": 0.66,
       "close": 0.73,
       "volume": 42000
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.68,
+      "high": 0.79,
+      "low": 0.68,
+      "close": 0.69,
+      "volume": 34400
     }
   ]
 }

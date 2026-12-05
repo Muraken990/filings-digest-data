@@ -1,9 +1,9 @@
 {
   "code": "SMCIP",
   "ticker": "SMCIP",
-  "last_updated": "2026-12-04 12:12:16",
+  "last_updated": "2026-12-05 12:12:12",
   "period": "5y",
-  "data_points": 122,
+  "data_points": 123,
   "data": [
     {
       "date": "2026-06-11",
@@ -980,6 +980,14 @@
       "low": 44.25,
       "close": 45.3,
       "volume": 1269600
+    },
+    {
+      "date": "2026-12-04",
+      "open": 43.34,
+      "high": 43.49,
+      "low": 41.77,
+      "close": 42.94,
+      "volume": 84800
     }
   ]
 }

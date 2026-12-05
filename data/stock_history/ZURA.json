@@ -1,9 +1,9 @@
 {
   "code": "ZURA",
   "ticker": "ZURA",
-  "last_updated": "2026-12-04 12:31:24",
+  "last_updated": "2026-12-05 12:31:17",
   "period": "5y",
-  "data_points": 931,
+  "data_points": 932,
   "data": [
     {
       "date": "2023-03-21",
@@ -7452,6 +7452,14 @@
       "low": 1.0,
       "close": 1.02,
       "volume": 1234900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.03,
+      "high": 1.05,
+      "low": 0.99,
+      "close": 1.0,
+      "volume": 1104700
     }
   ]
 }

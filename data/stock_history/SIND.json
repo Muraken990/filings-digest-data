@@ -1,9 +1,9 @@
 {
   "code": "SIND",
   "ticker": "SIND",
-  "last_updated": "2026-12-04 12:10:37",
+  "last_updated": "2026-12-05 12:10:34",
   "period": "5y",
-  "data_points": 112,
+  "data_points": 113,
   "data": [
     {
       "date": "2026-06-26",
@@ -900,6 +900,14 @@
       "low": 10.42,
       "close": 10.7,
       "volume": 274400
+    },
+    {
+      "date": "2026-12-04",
+      "open": 10.76,
+      "high": 11.4,
+      "low": 10.45,
+      "close": 11.02,
+      "volume": 196300
     }
   ]
 }

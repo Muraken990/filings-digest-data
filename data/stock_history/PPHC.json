@@ -1,9 +1,9 @@
 {
   "code": "PPHC",
   "ticker": "PPHC",
-  "last_updated": "2026-12-04 12:00:58",
+  "last_updated": "2026-12-05 12:00:58",
   "period": "5y",
-  "data_points": 215,
+  "data_points": 216,
   "data": [
     {
       "date": "2026-01-28",
@@ -1724,6 +1724,14 @@
       "low": 9.57,
       "close": 9.67,
       "volume": 90400
+    },
+    {
+      "date": "2026-12-04",
+      "open": 9.73,
+      "high": 10.51,
+      "low": 9.5,
+      "close": 10.4,
+      "volume": 202000
     }
   ]
 }

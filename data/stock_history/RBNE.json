@@ -1,9 +1,9 @@
 {
   "code": "RBNE",
   "ticker": "RBNE",
-  "last_updated": "2026-12-04 12:03:36",
+  "last_updated": "2026-12-05 12:03:36",
   "period": "5y",
-  "data_points": 414,
+  "data_points": 415,
   "data": [
     {
       "date": "2025-04-11",
@@ -3315,7 +3315,15 @@
       "high": 1.81,
       "low": 1.72,
       "close": 1.74,
-      "volume": 126600
+      "volume": 138900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.65,
+      "high": 1.67,
+      "low": 1.55,
+      "close": 1.57,
+      "volume": 201500
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "code": "RAPP",
   "ticker": "RAPP",
-  "last_updated": "2026-12-04 12:03:35",
+  "last_updated": "2026-12-05 12:03:35",
   "period": "5y",
-  "data_points": 625,
+  "data_points": 626,
   "data": [
     {
       "date": "2024-06-07",
@@ -5003,7 +5003,15 @@
       "high": 27.19,
       "low": 26.07,
       "close": 26.25,
-      "volume": 334700
+      "volume": 355000
+    },
+    {
+      "date": "2026-12-04",
+      "open": 26.92,
+      "high": 26.92,
+      "low": 25.23,
+      "close": 25.46,
+      "volume": 532400
     }
   ]
 }

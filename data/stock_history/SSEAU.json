@@ -1,9 +1,9 @@
 {
   "code": "SSEAU",
   "ticker": "SSEAU",
-  "last_updated": "2026-12-04 12:14:05",
+  "last_updated": "2026-12-05 12:14:01",
   "period": "5y",
-  "data_points": 333,
+  "data_points": 334,
   "data": [
     {
       "date": "2025-08-08",
@@ -2668,6 +2668,14 @@
       "low": 11.11,
       "close": 11.11,
       "volume": 0
+    },
+    {
+      "date": "2026-12-04",
+      "open": 10.75,
+      "high": 10.75,
+      "low": 10.61,
+      "close": 10.61,
+      "volume": 1000
     }
   ]
 }

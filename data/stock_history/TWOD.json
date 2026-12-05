@@ -1,9 +1,9 @@
 {
   "code": "TWOD",
   "ticker": "TWOD",
-  "last_updated": "2026-12-04 12:21:02",
+  "last_updated": "2026-12-05 12:20:56",
   "period": "5y",
-  "data_points": 390,
+  "data_points": 391,
   "data": [
     {
       "date": "2025-05-16",
@@ -3124,6 +3124,14 @@
       "low": 25.41,
       "close": 25.47,
       "volume": 1700
+    },
+    {
+      "date": "2026-12-04",
+      "open": 25.39,
+      "high": 25.4,
+      "low": 25.39,
+      "close": 25.4,
+      "volume": 800
     }
   ]
 }

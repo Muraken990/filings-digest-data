@@ -1,9 +1,9 @@
 {
   "code": "PLSM",
   "ticker": "PLSM",
-  "last_updated": "2026-12-04 12:00:05",
+  "last_updated": "2026-12-05 12:00:05",
   "period": "5y",
-  "data_points": 220,
+  "data_points": 221,
   "data": [
     {
       "date": "2026-01-21",
@@ -1764,6 +1764,14 @@
       "low": 1.18,
       "close": 1.19,
       "volume": 10100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.23,
+      "high": 1.23,
+      "low": 1.15,
+      "close": 1.15,
+      "volume": 7900
     }
   ]
 }

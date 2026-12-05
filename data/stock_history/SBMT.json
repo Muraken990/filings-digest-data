@@ -1,9 +1,9 @@
 {
   "code": "SBMT",
   "ticker": "SBMT",
-  "last_updated": "2026-12-04 12:08:46",
+  "last_updated": "2026-12-05 12:08:45",
   "period": "5y",
-  "data_points": 151,
+  "data_points": 152,
   "data": [
     {
       "date": "2026-04-30",
@@ -1212,6 +1212,14 @@
       "low": 5.95,
       "close": 6.08,
       "volume": 125600
+    },
+    {
+      "date": "2026-12-04",
+      "open": 6.09,
+      "high": 6.15,
+      "low": 5.85,
+      "close": 5.9,
+      "volume": 173600
     }
   ]
 }

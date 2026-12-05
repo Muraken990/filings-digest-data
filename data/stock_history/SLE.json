@@ -1,9 +1,9 @@
 {
   "code": "SLE",
   "ticker": "SLE",
-  "last_updated": "2026-12-04 12:11:27",
+  "last_updated": "2026-12-05 12:11:23",
   "period": "5y",
-  "data_points": 4,
+  "data_points": 5,
   "data": [
     {
       "date": "2025-06-23",
@@ -35,7 +35,15 @@
       "high": 4.3,
       "low": 3.42,
       "close": 3.73,
-      "volume": 104998
+      "volume": 111198
+    },
+    {
+      "date": "2026-12-04",
+      "open": 3.82,
+      "high": 3.82,
+      "low": 3.06,
+      "close": 3.13,
+      "volume": 85628
     }
   ]
 }
